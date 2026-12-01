@@ -114,16 +114,26 @@ function NavBar() {
                                         isActive ? "active" : ""
                                     }
                                 >About</NavLink></li>
-                            <li><a href="/contact">Contact</a></li>
+                            <li>
+                                <NavLink
+                                    to="/contact"
+                                    className={({ isActive }) =>
+                                        isActive ? "active" : ""
+                                    }
+                                >Contact</NavLink>
+                            </li>
 
                         </ul>
 
                         {/* Actions */}
                         <div className="ak-nav-actions">
 
-                            <a href="/login" className="btn btn-outline">
+                            <NavLink
+                                    to="/login"
+                                    className={({ isActive }) =>
+                                        isActive ? "active btn btn-outline" : "btn btn-outline"}>
                                 Log In
-                            </a>
+                            </NavLink>
 
                             <div className="gradient-btn">
                                 <a href="/register">

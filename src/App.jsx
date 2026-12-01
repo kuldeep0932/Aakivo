@@ -8,8 +8,13 @@ import Home from './pages/Home.jsx';
 import OurInfluencers from './pages/OurInfluencers.jsx';
 import CreatorProfile from './pages/CreatorProfile.jsx';
 import PricingPage from './pages/PricingPage.jsx';
-import AboutPage from './pages/AboutPage.jsx'
+import AboutPage from './pages/AboutPage.jsx';
+import ContactPage from './pages/ContactPage.jsx'
+import Login from './pages/Login.jsx';
+import Register from './pages/Register.jsx';
 
+// profile pages
+import CreatorProfileForm from './components/profile/CreatorProfileForm.jsx';
 
 import Footer from './components/layout/Footer.jsx';
 
@@ -40,6 +45,19 @@ function App() {
             path="/about"
             element={<AboutPage />}
           />
+          <Route
+            path="/contact"
+            element={<ContactPage />}
+          />
+          <Route
+            path="/login"
+            element={<Login />}
+          />
+          <Route
+            path="/profile/creator-profile-setup"
+            element={<CreatorProfileForm />}
+          />
+          
 
         </Routes>
       </BrowserRouter>

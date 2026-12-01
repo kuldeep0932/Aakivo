@@ -3711,152 +3711,1287 @@ a:hover {
   padding-bottom: 160px;
 }
 
+
+
 /* ========================================
-   RESPONSIVE DESIGN
+   CONTACT SECTION
 ======================================== */
 
-@media (max-width: 991px) {
+.contact-section {
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
 
-  .pricing-plan-content {
-    gap: 35px;
-    padding: 35px;
-  }
-
-  .pricing-plan-details {
-    padding-right: 25px;
-  }
-
-  .pricing-plan-price strong {
-    font-size: 42px;
-  }
-
-  .pricing-plan-tabs {
-    padding: 12px 20px;
-  }
-
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 0.85fr 1.35fr;
+  gap: 55px;
+  align-items: center;
 }
 
 
-@media (max-width: 767px) {
+/* ========================================
+   LEFT CONTACT INFORMATION
+======================================== */
 
-  .pricing-plan-wrapper {
-    border-radius: 15px;
+.contact-info {
+  width: 100%;
+}
+
+.contact-label {
+  display: inline-block;
+  color: var(--primary-color, #8B20F5);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.contact-info .section-heading {
+  margin-bottom: 15px;
+  text-align: left;
+  font-size: 50px;
+}
+
+.contact-info .section-heading span,
+.contact-form-wrapper .section-heading span {
+  color: var(--primary-color, #8B20F5);
+}
+
+.contact-description,
+.contact-form-description {
+  color: var(--text-color, #625D70);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+
+/* ========================================
+   CONTACT INFORMATION CARDS
+======================================== */
+
+.contact-info-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 17px 20px;
+  margin-bottom: 14px;
+  background: #ffffff;
+  border: 1px solid #f0eafa;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(91, 22, 216, 0.05);
+  transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-3px);
+  border-color: #d9c1ff;
+  box-shadow: 0 8px 24px rgba(91, 22, 216, 0.09);
+}
+
+.contact-info-icon {
+  width: 62px;
+  height: 62px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-soft, #F3E9FF);
+  color: var(--primary-color, #8B20F5);
+  border-radius: 50%;
+  font-size: 23px;
+}
+
+.contact-info-card h4 {
+  color: var(--brand-dark, #0B0521);
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.contact-info-card a {
+  color: var(--primary-color, #8B20F5);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-info-card p {
+  color: var(--text-color, #625D70);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+/* ========================================
+   SOCIAL LINKS
+======================================== */
+
+.contact-social {
+  margin-top: 22px;
+}
+
+.contact-social h4 {
+  color: var(--brand-dark, #0B0521);
+  font-size: 18px;
+  margin: 0 0 14px;
+}
+
+.contact-social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-social-links a {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--gradient-brand, linear-gradient(135deg, #5B16D8, #B020FF));
+  color: #ffffff;
+  font-size: 15px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-social-links a:hover {
+  transform: translateY(-4px);
+}
+
+
+/* ========================================
+   CONTACT FORM WRAPPER
+======================================== */
+
+.contact-form-wrapper {
+  padding: 35px 40px;
+  background: #ffffff;
+  border: 1px solid #f0eafa;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(91, 22, 216, 0.07);
+}
+
+.contact-form-wrapper .section-heading {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.contact-form-description {
+  margin-bottom: 25px;
+}
+
+
+/* ========================================
+   FORM FIELDS
+======================================== */
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.contact-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.contact-form-group label {
+  color: var(--brand-dark, #0B0521);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.contact-form-group label span {
+  color: #e1306c;
+}
+
+.contact-form-group input,
+.contact-form-group select,
+.contact-form-group textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #e9e5f0;
+  border-radius: 11px;
+  background: #ffffff;
+  color: var(--brand-dark, #0B0521);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.contact-form-group input,
+.contact-form-group select {
+  height: 49px;
+}
+
+.contact-form-group textarea {
+  min-height: 135px;
+  resize: vertical;
+}
+
+.contact-form-group input::placeholder,
+.contact-form-group textarea::placeholder {
+  color: #9690a5;
+}
+
+.contact-form-group input:focus,
+.contact-form-group select:focus,
+.contact-form-group textarea:focus {
+  border-color: var(--primary-color, #8B20F5);
+  box-shadow: 0 0 0 3px rgba(139, 32, 245, 0.08);
+}
+
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.contact-submit {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  border: none;
+}
+
+.contact-submit i {
+  font-size: 16px;
+}
+
+
+/* ========================================
+   FAQ SECTION
+======================================== */
+
+.ak-faq-section {
+  background: #ffffff;
+}
+
+
+/* ========================================
+   SECTION HEADING
+======================================== */
+
+.ak-faq-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.ak-faq-label {
+  display: inline-block;
+  color: var(--primary-color, #8B20F5);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.ak-faq-heading .section-heading {
+  margin-bottom: 8px;
+}
+
+.ak-faq-heading .section-heading span {
+  color: var(--primary-color, #8B20F5);
+}
+
+.ak-faq-heading .section-subtitle {
+  margin-bottom: 0;
+}
+
+
+/* ========================================
+   FAQ LIST
+======================================== */
+
+.ak-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+/* ========================================
+   FAQ ITEM
+======================================== */
+
+.ak-faq-item {
+  background: #f6f2ff;
+  border: 1px solid transparent;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.ak-faq-item:hover {
+  border-color: #e5d4ff;
+}
+
+
+/* ========================================
+   FAQ QUESTION
+======================================== */
+
+.ak-faq-question {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 15px 22px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ak-faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.ak-faq-question::marker {
+  content: "";
+}
+
+
+/* Question Icon */
+
+.ak-faq-icon {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: #ffffff;
+  font-size: 13px;
+}
+
+
+/* Question Text */
+
+.ak-faq-question-text {
+  flex: 1;
+  color: var(--brand-dark, #0B0521);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+
+/* Plus Icon */
+
+.ak-faq-toggle {
+  color: var(--brand-dark, #0B0521);
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.ak-faq-item[open] .ak-faq-toggle {
+  transform: rotate(45deg);
+  color: var(--primary-color, #8B20F5);
+}
+
+
+/* ========================================
+   FAQ ANSWER
+======================================== */
+
+.ak-faq-answer {
+  padding: 0 60px 17px 64px;
+  animation: faqFade 0.3s ease;
+}
+
+.ak-faq-answer p {
+  color: var(--text-color, #625D70);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.contactPage .campaign-cta-section {
+  background: #ffffff !important;
+}
+
+@keyframes faqFade {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
   }
 
-  .pricing-plan-tabs {
-    gap: 6px;
-    padding: 12px;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
+}
 
-  .pricing-plan-tab {
+
+/* ========================================
+   LOGIN PAGE
+======================================== */
+body:has(.login-page) header,
+body:has(.login-page) footer,
+body:has(.login-page) .ak-topbar {
+  display: none;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+
+  background:
+    radial-gradient(circle at 15% 20%, rgba(176, 32, 255, 0.18), transparent 35%),
+    radial-gradient(circle at 85% 80%, rgba(139, 32, 245, 0.18), transparent 35%),
+    #f5efff;
+  position: relative;
+  z-index: 0;
+}
+
+.login-page>img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+/* ========================================
+   LOGIN CONTAINER
+======================================== */
+
+.login-container {
+  width: 100%;
+  max-width: 600px;
+}
+
+
+/* LOGO */
+
+.login-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.login-logo img {
+  width: 230px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ========================================
+   LOGIN HEADING
+======================================== */
+
+.login-heading {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.login-heading h1 {
+  margin-bottom: 10px;
+  color: var(--brand-dark, #0B0521);
+}
+
+.login-heading h1 span {
+  color: var(--primary-color, #8B20F5);
+}
+
+.login-heading p {
+  margin-bottom: 18px;
+  color: var(--text-color, #625D70);
+}
+
+.login-heading-line {
+  width: 110px;
+  height: 4px;
+  margin: auto;
+  border-radius: 10px;
+  background: var(--gradient-primary);
+}
+
+
+/* ========================================
+   LOGIN FORM
+======================================== */
+
+.login-form-wrapper {
+  padding: 35px 42px;
+  background: #ffffff;
+  border: 1px solid rgba(139, 32, 245, 0.10);
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(75, 35, 130, 0.10);
+}
+
+.login-form-group {
+  margin-bottom: 20px;
+}
+
+.login-form-group label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--brand-dark, #0B0521);
+  font-weight: 600;
+}
+
+.login-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 14px;
+  border: 1px solid #e4dced;
+  border-radius: 14px;
+  background: #ffffff;
+  transition: border-color 0.3s ease;
+}
+
+.login-input-wrapper:focus-within {
+  border-color: var(--primary-color, #8B20F5);
+}
+
+.login-input-wrapper>i {
+  color: var(--primary-color, #8B20F5);
+  font-size: 16px;
+}
+
+.login-input-wrapper input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--brand-dark, #0B0521);
+  font: 14px;
+}
+
+.login-input-wrapper input::placeholder {
+  color: #aaa2bd;
+}
+
+.login-input-wrapper .password-toggle {
+  cursor: pointer;
+}
+
+
+/* ========================================
+   REMEMBER & FORGOT PASSWORD
+======================================== */
+
+.login-form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 5px 0 25px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.remember-me input {
+  width: 19px;
+  height: 19px;
+  accent-color: var(--primary-color, #8B20F5);
+}
+
+.remember-me span {
+  color: var(--brand-dark, #0B0521);
+  font-size: 14px;
+}
+
+.login-form-options>a,
+.login-signup a {
+  color: var(--primary-color, #8B20F5);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+
+/* ========================================
+   SIGN IN BUTTON
+======================================== */
+
+.login-submit-btn {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border: none;
+  border-radius: 30px;
+  background: var(--gradient-primary);
+  color: #ffffff;
+  font: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 7px 18px rgba(139, 32, 245, 0.20);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(139, 32, 245, 0.28);
+}
+
+
+/* ========================================
+   DIVIDER
+======================================== */
+
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 28px 0;
+}
+
+.login-divider span {
+  flex: 1;
+  height: 1px;
+  background: #e5ddec;
+}
+
+.login-divider p {
+  margin: 0;
+  color: #817797;
+  font-weight: 600;
+}
+
+
+/* ========================================
+   SIGN UP
+======================================== */
+
+.login-signup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.login-signup p {
+  margin: 0;
+  color: var(--text-color, #625D70);
+}
+
+.login-signup a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+/* ========================================
+   REGISTER FORM LAYOUT
+======================================== */
+
+.register-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 18px;
+  row-gap: 0;
+  width: 100%;
+}
+
+/* Register As - Full Width */
+.register-form .login-form-group:nth-child(1) {
+  grid-column: 1 / -1;
+}
+
+/* Full Name & Email */
+.register-form .login-form-group:nth-child(2),
+.register-form .login-form-group:nth-child(3) {
+  grid-column: span 1;
+}
+
+/* Password & Confirm Password */
+.register-form .login-form-group:nth-child(4),
+.register-form .login-form-group:nth-child(5) {
+  grid-column: span 1;
+}
+
+/* Input Width */
+.register-form .login-form-group,
+.register-form .login-input-wrapper {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Terms & Conditions */
+.register-form .login-form-options {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* Create Account Button */
+.register-form .login-submit-btn {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* Divider */
+.register-form .login-divider {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* Sign In */
+.register-form .login-signup {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* Register Select Field */
+
+.register-form .login-input-wrapper select {
+  width: 100%;
+  height: 50px;
+  padding: 0 5px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--brand-dark, #0B0521);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* Placeholder */
+.register-form .login-input-wrapper select:invalid {
+  color: #aaa5b8;
+}
+
+/* Dropdown Options */
+.register-form .login-input-wrapper select option {
+  color: var(--brand-dark, #0B0521);
+  background: #fff;
+  padding: 10px;
+}
+
+/* Select Icon */
+.register-form .login-input-wrapper>i {
+  color: var(--primary-color, #8B20F5);
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+/* Focus Effect */
+.register-form .login-input-wrapper:focus-within {
+  border-color: var(--primary-color, #8B20F5);
+  box-shadow: 0 0 0 3px rgba(139, 32, 245, 0.08);
+}
+
+
+
+
+
+
+
+
+/* ========================================
+   AKIVO COMMON FORM ELEMENTS
+   Reusable across all pages
+======================================== */
+
+.ak-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.ak-form-label {
+  color: var(--dark-color, #0B0521);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.ak-form-label span {
+  color: #e91e63;
+}
+
+/* Input wrapper */
+
+.ak-form-control-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Leading icon */
+
+.ak-form-icon {
+  position: absolute;
+  left: 17px;
+  color: var(--primary-color, #8B20F5);
+  font-size: 17px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Common input, select and textarea */
+
+.ak-form-control {
+  width: 100%;
+  min-width: 0;
+  height: 49px;
+  padding: 0 16px 0 48px;
+  border: 1px solid #e4def0;
+  border-radius: 13px;
+  outline: none;
+  background: #fff;
+  color: var(--dark-color, #0B0521);
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.ak-form-control::placeholder {
+  color: #a39bb8;
+}
+
+.ak-form-control:focus {
+  border-color: var(--primary-color, #8B20F5);
+  box-shadow: 0 0 0 3px rgba(139, 32, 245, 0.08);
+}
+
+/* Select field */
+
+select.ak-form-control {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  padding-right: 42px;
+}
+
+.ak-form-select-icon {
+  position: absolute;
+  right: 17px;
+  color: var(--primary-color, #8B20F5);
+  font-size: 13px;
+  pointer-events: none;
+}
+
+/* Textarea */
+
+.ak-form-control.ak-form-textarea {
+  height: 59px;
+  min-height: 59px;
+  resize: vertical;
+  padding-top: 14px;
+  padding-bottom: 12px;
+}
+
+/* File upload */
+
+.ak-form-upload {
+  width: 100%;
+  min-height: 132px;
+  border: 1.5px dashed #d9cafa;
+  border-radius: 14px;
+  background: #faf8ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.ak-form-upload:hover {
+  border-color: var(--primary-color, #8B20F5);
+  background: #f6f0ff;
+}
+
+.ak-form-upload i {
+  color: var(--primary-color, #8B20F5);
+  font-size: 32px;
+}
+
+.ak-form-upload strong {
+  color: var(--dark-color, #0B0521);
+  font-size: 14px;
+}
+
+.ak-form-upload small {
+  color: #8b82a6;
+  font-size: 12px;
+}
+
+.ak-form-upload img {
+  width: 100%;
+  height: 132px;
+  object-fit: cover;
+}
+
+/* Checkbox */
+
+.ak-form-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13px;
+  color: var(--text-color, #625D70);
+}
+
+.ak-form-checkbox input {
+  accent-color: var(--primary-color, #8B20F5);
+  margin-top: 3px;
+}
+
+/* Form action buttons */
+
+.ak-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.ak-form-btn {
+  min-height: 46px;
+  padding: 0 28px;
+  border-radius: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ak-form-btn-outline {
+  color: var(--primary-color, #8B20F5);
+  background: #fff;
+  border: 1px solid var(--primary-color, #8B20F5);
+}
+
+.ak-form-btn-outline:hover {
+  color: #fff;
+  background: var(--primary-color, #8B20F5);
+}
+
+.ak-form-btn-primary {
+  color: #fff;
+  border: none;
+  background: var(--gradient-primary, linear-gradient(135deg, #7010F0, #B020FF));
+  box-shadow: 0 5px 15px rgba(139, 32, 245, 0.15);
+}
+
+.ak-form-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(139, 32, 245, 0.25);
+}
+
+
+/* ========================================
+   CREATOR PROFILE SECTION
+======================================== */
+
+.creator-profile-section {
+  padding: 60px 0;
+  background: #f7f1ff;
+  min-height: 100vh;
+}
+
+.creator-profile-card {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 38px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(91, 22, 216, 0.08);
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.creator-profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.creator-profile-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  margin-bottom: 12px;
+  border-radius: 30px;
+  background: var(--primary-soft, #F3E9FF);
+  color: var(--primary-color, #8B20F5);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.creator-profile-header .section-heading {
+  margin-bottom: 8px;
+}
+
+.creator-profile-header .section-heading span {
+  color: var(--primary-color, #8B20F5);
+}
+
+.creator-profile-header .section-subtitle {
+  margin-bottom: 0;
+}
+
+
+/* ========================================
+   PROGRESS STEPS
+======================================== */
+
+.creator-profile-steps {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 5px;
+  flex-shrink: 0;
+}
+
+.creator-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 75px;
+}
+
+.creator-step span {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #eee9fa;
+  color: #9990b3;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.creator-step.active span {
+  background: var(--gradient-primary);
+  color: #fff;
+}
+
+.creator-step p {
+  margin: 0;
+  font-size: 12px;
+  color: #8b82a6;
+  white-space: nowrap;
+}
+
+.creator-step.active p {
+  color: var(--dark-color, #0B0521);
+  font-weight: 600;
+}
+
+.creator-step-line {
+  width: 40px;
+  height: 1px;
+  background: #e3d9f5;
+  margin-bottom: 22px;
+}
+
+
+/* ========================================
+   CREATOR FORM GRID
+======================================== */
+
+.creator-profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  grid-template-areas:
+    "photo name"
+    "photo username"
+    "location category"
+    "instagram youtube"
+    "facebook followers"
+    "about about";
+  gap: 22px 26px;
+}
+
+.creator-photo-field {
+  grid-area: photo;
+}
+
+.creator-name-field {
+  grid-area: name;
+}
+
+.creator-username-field {
+  grid-area: username;
+}
+
+.creator-about-field {
+  grid-area: about;
+}
+
+
+/* ========================================
+   PROFILE PHOTO
+======================================== */
+
+.ak-form-upload {
+  height: 132px;
+}
+
+.creator-about-field .ak-form-control-wrap {
+  align-items: flex-start;
+}
+
+.creator-about-field .ak-form-icon {
+  top: 15px;
+}
+
+
+/* ========================================
+   STEP INTRO
+======================================== */
+
+.creator-step-intro {
+    grid-column: 1 / -1;
+    margin-bottom: 10px;
+}
+
+.creator-step-intro h3 {
+    margin-bottom: 8px;
+    color: var(--brand-dark);
+}
+
+.creator-step-intro p {
+    margin: 0;
+    color: var(--text-color);
+}
+
+
+/* ========================================
+   PROGRESS STEPS
+======================================== */
+
+.creator-step-line.active {
+    background: var(--primary-color);
+}
+
+.creator-step.active span {
+    background: var(--gradient-primary);
+    color: #fff;
+}
+
+
+/* ========================================
+   PORTFOLIO STEP
+======================================== */
+
+.creator-portfolio-step {
+    display: flex;
     flex-direction: column;
-    gap: 5px;
-    min-height: 75px;
-    padding: 8px 5px;
-  }
-
-  .pricing-plan-tab-icon {
-    font-size: 21px;
-  }
-
-  .pricing-plan-content {
-    grid-template-columns: 1fr;
-    gap: 30px;
-    padding: 30px 25px;
-  }
-
-  .pricing-plan-details {
-    padding: 0 0 25px;
-    border-right: none;
-    border-bottom: 1px solid #e8d9ff;
-  }
-
-  .pricing-plan-price strong {
-    font-size: 40px;
-  }
-
+    gap: 22px;
 }
 
-
-@media (max-width: 480px) {
-
-  .pricing-plan-tabs {
-    gap: 4px;
-    padding: 10px 6px;
-  }
-
-  .pricing-plan-tab {
-    font-size: 12px;
-    min-height: 68px;
-  }
-
-  .pricing-plan-tab-icon {
-    font-size: 19px;
-  }
-
-  .pricing-plan-content {
-    padding: 25px 18px;
-  }
-
-  .pricing-plan-price strong {
-    font-size: 36px;
-  }
-
-  .pricing-plan-price span {
-    font-size: 16px;
-  }
-
-  .pricing-plan-actions .gradient-btn {
-    max-width: 100%;
-  }
-
+.creator-portfolio-upload .ak-form-upload {
+    min-height: 170px;
+    cursor: pointer;
 }
 
 
 /* ========================================
-   RESPONSIVE DESIGN
+   UPLOADED PORTFOLIO FILES
 ======================================== */
 
-@media (max-width: 991px) {
-
-  .pricing-intro-wrapper {
-    gap: 28px;
-  }
-
-  .pricing-intro-image {
-    height: 340px;
-  }
-
+.creator-portfolio-files {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 15px;
 }
+
+.creator-portfolio-file {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: #fff;
+    min-width: 0;
+}
+
+.creator-portfolio-file > i {
+    color: var(--color-primary);
+    font-size: 18px;
+}
+
+.creator-portfolio-file span {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.creator-portfolio-file button {
+    border: none;
+    background: transparent;
+    color: #e53959;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
 
 @media (max-width: 767px) {
 
-  .pricing-intro-wrapper {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
+    .creator-portfolio-files {
+        grid-template-columns: 1fr;
+    }
 
-  .pricing-intro-image {
-    height: 350px;
-  }
-
-  .pricing-intro-content {
-    max-width: 100%;
-  }
+    .creator-step-intro {
+        margin-bottom: 5px;
+    }
 
 }
-
-@media (max-width: 480px) {
-
-  .pricing-intro-image {
-    height: 260px;
-  }
-
-}
-
-
-
-
 
 /* ========================================
    RESPONSIVE DESIGN
@@ -3864,12 +4999,21 @@ a:hover {
 
 @media (max-width: 991px) {
 
-  .creator-profile-gallery {
-    height: 220px;
+  .creator-profile-card {
+    padding: 30px;
   }
 
-  .creator-profile-packages-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .creator-profile-header {
+    flex-direction: column;
+  }
+
+  .creator-profile-steps {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .creator-profile-grid {
+    gap: 20px;
   }
 
 }
@@ -3878,45 +5022,44 @@ a:hover {
 @media (max-width: 767px) {
 
   .creator-profile-section {
-    padding: 20px 0 35px;
+    padding: 35px 0;
   }
 
-  .creator-profile-gallery {
+  .creator-profile-card {
+    padding: 24px 18px;
+    border-radius: 18px;
+  }
+
+  .creator-profile-steps {
+    gap: 5px;
+  }
+
+  .creator-step {
+    min-width: 65px;
+  }
+
+  .creator-step-line {
+    width: 20px;
+  }
+
+  .creator-profile-grid {
     grid-template-columns: 1fr;
-    grid-template-rows: 220px 100px;
-    height: auto;
+    grid-template-areas:
+      "photo"
+      "name"
+      "username"
+      "location"
+      "category"
+      "instagram"
+      "youtube"
+      "facebook"
+      "followers"
+      "about";
+    gap: 18px;
   }
 
-  .creator-profile-gallery-side {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
-  }
-
-  .creator-profile-info {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .creator-profile-info-actions {
-    width: 100%;
-    padding: 0;
-    border: none;
-  }
-
-  .creator-profile-name {
-    font-size: 23px;
-  }
-
-  .creator-profile-packages-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .creator-profile-package {
-    padding: 16px;
-  }
-
-  .creator-profile-custom-offer {
-    justify-content: flex-start;
+  .creator-photo-field {
+    max-width: 100%;
   }
 
 }
@@ -3924,29 +5067,108 @@ a:hover {
 
 @media (max-width: 480px) {
 
-  .creator-profile-gallery {
-    grid-template-rows: 190px 85px;
+  .creator-profile-card {
+    padding: 20px 15px;
   }
 
-  .creator-profile-meta {
-    flex-wrap: wrap;
-    gap: 8px;
+  .creator-profile-steps {
+    justify-content: space-between;
   }
 
-  .creator-profile-social-links {
-    gap: 15px;
+  .creator-step {
+    min-width: auto;
   }
 
-  .creator-profile-section-title {
-    font-size: 16px;
-    flex-wrap: wrap;
+  .creator-step p {
+    font-size: 10px;
   }
 
-  .creator-profile-about p {
-    font-size: 13px;
+  .creator-step-line {
+    width: 15px;
   }
 
 }
+
+
+/* Common responsive styles */
+
+@media (max-width: 480px) {
+  .ak-form-control {
+    height: 46px;
+    font-size: 13px;
+  }
+
+  .ak-form-label {
+    font-size: 14px;
+  }
+
+  .ak-form-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .ak-form-btn {
+    width: 100%;
+  }
+}
+
+
+
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+  .register-form {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+  }
+
+  .register-form .login-form-group:nth-child(n) {
+    grid-column: 1 / -1;
+  }
+
+}
+
+
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 576px) {
+
+  .login-page {
+    padding: 30px 15px;
+  }
+
+  .login-logo img {
+    width: 190px;
+  }
+
+  .login-form-wrapper {
+    padding: 28px 20px;
+  }
+
+  .login-heading h1 {
+    font-size: 27px;
+  }
+
+  .login-form-options {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .login-submit-btn {
+    height: 54px;
+  }
+
+}
+
+
 
 
 
@@ -4336,6 +5558,48 @@ a:hover {
   .campaign-cta-image {
     height: 120px;
   }
+
+  .creator-profile-gallery {
+    height: 220px;
+  }
+
+  .creator-profile-packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pricing-intro-wrapper {
+    gap: 28px;
+  }
+
+  .pricing-intro-image {
+    height: 340px;
+  }
+
+  .pricing-plan-content {
+    gap: 35px;
+    padding: 35px;
+  }
+
+  .pricing-plan-details {
+    padding-right: 25px;
+  }
+
+  .pricing-plan-price strong {
+    font-size: 42px;
+  }
+
+  .pricing-plan-tabs {
+    padding: 12px 20px;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+  }
+
+  .contact-form-wrapper {
+    padding: 30px 25px;
+  }
 }
 
 
@@ -4648,6 +5912,115 @@ a:hover {
   .influencer-search-form {
     justify-content: center;
   }
+
+  .creator-profile-section {
+    padding: 20px 0 35px;
+  }
+
+  .creator-profile-gallery {
+    grid-template-columns: 1fr;
+    grid-template-rows: 220px 100px;
+    height: auto;
+  }
+
+  .creator-profile-gallery-side {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .creator-profile-info {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .creator-profile-info-actions {
+    width: 100%;
+    padding: 0;
+    border: none;
+  }
+
+  .creator-profile-name {
+    font-size: 23px;
+  }
+
+  .creator-profile-packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .creator-profile-package {
+    padding: 16px;
+  }
+
+  .creator-profile-custom-offer {
+    justify-content: flex-start;
+  }
+
+  .pricing-intro-wrapper {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .pricing-intro-image {
+    height: 350px;
+  }
+
+  .pricing-intro-content {
+    max-width: 100%;
+  }
+
+  .pricing-plan-wrapper {
+    border-radius: 15px;
+  }
+
+  .pricing-plan-tabs {
+    gap: 6px;
+    padding: 12px;
+  }
+
+  .pricing-plan-tab {
+    flex-direction: column;
+    gap: 5px;
+    min-height: 75px;
+    padding: 8px 5px;
+  }
+
+  .pricing-plan-tab-icon {
+    font-size: 21px;
+  }
+
+  .pricing-plan-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 30px 25px;
+  }
+
+  .pricing-plan-details {
+    padding: 0 0 25px;
+    border-right: none;
+    border-bottom: 1px solid #e8d9ff;
+  }
+
+  .pricing-plan-price strong {
+    font-size: 40px;
+  }
+
+  .ak-faq-heading {
+    margin-bottom: 22px;
+  }
+
+  .ak-faq-question {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .ak-faq-question-text {
+    font-size: 14px;
+  }
+
+  .ak-faq-answer {
+    padding: 0 18px 16px 53px;
+  }
+
 }
 
 @media (max-width: 600px) {
@@ -5180,6 +6553,117 @@ a:hover {
 
   .breadcrumb-banner-title {
     font-size: 28px;
+  }
+
+  .creator-profile-gallery {
+    grid-template-rows: 190px 85px;
+  }
+
+  .creator-profile-meta {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .creator-profile-social-links {
+    gap: 15px;
+  }
+
+  .creator-profile-section-title {
+    font-size: 16px;
+    flex-wrap: wrap;
+  }
+
+  .creator-profile-about p {
+    font-size: 13px;
+  }
+
+  .pricing-intro-image {
+    height: 260px;
+  }
+
+  .pricing-plan-tabs {
+    gap: 4px;
+    padding: 10px 6px;
+  }
+
+  .pricing-plan-tab {
+    font-size: 12px;
+    min-height: 68px;
+  }
+
+  .pricing-plan-tab-icon {
+    font-size: 19px;
+  }
+
+  .pricing-plan-content {
+    padding: 25px 18px;
+  }
+
+  .pricing-plan-price strong {
+    font-size: 36px;
+  }
+
+  .pricing-plan-price span {
+    font-size: 16px;
+  }
+
+  .pricing-plan-actions .gradient-btn {
+    max-width: 100%;
+  }
+
+  .contact-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contact-info-card {
+    padding: 14px;
+  }
+
+  .contact-info-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 20px;
+  }
+
+  .contact-form-wrapper {
+    padding: 24px 17px;
+  }
+
+  .contact-description,
+  .contact-form-description {
+    font-size: 14px;
+  }
+
+  .contact-social-links {
+    gap: 9px;
+  }
+
+  .ak-faq-label {
+    font-size: 11px;
+  }
+
+  .ak-faq-question {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .ak-faq-icon {
+    width: 23px;
+    height: 23px;
+    font-size: 11px;
+  }
+
+  .ak-faq-question-text {
+    font-size: 13px;
+  }
+
+  .ak-faq-answer {
+    padding-left: 46px;
+  }
+
+  .ak-faq-answer p {
+    font-size: 13px;
   }
 }
 
