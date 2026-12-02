@@ -1,0 +1,182 @@
+
+import { NavLink, useNavigate } from "react-router-dom";
+import { useContext } from "react";
+import logo from "../../assets/images/aakivo-logo.png";
+// import { AuthContext } from "../../context/AuthContext";
+
+function Sidebar({ role }) {
+
+    const navigate = useNavigate();
+
+    // Get logged-in user information
+    // const auth = useContext(AuthContext);
+
+    // Use the supplied role or authenticated user's role
+    // const userRole = role || auth?.user?.role || "creator";
+    const userRole = role || "creator";
+    
+    // Creator Navigation
+    const creatorMenu = [
+        {
+            title: "Dashboard",
+            path: "/dashboard/creator",
+            icon: "fas fa-th-large",
+        },
+        {
+            title: "My Profile",
+            path: "/creator/profile",
+            icon: "fas fa-user",
+        },
+        {
+            title: "My Portfolio",
+            path: "/creator/portfolio",
+            icon: "fas fa-images",
+        },
+        {
+            title: "Services & Pricing",
+            path: "/creator/services",
+            icon: "fas fa-tags",
+        },
+        {
+            title: "Requests",
+            path: "/creator/requests",
+            icon: "fas fa-envelope",
+        },
+        {
+            title: "Collaborations",
+            path: "/creator/collaborations",
+            icon: "fas fa-handshake",
+        },
+        {
+            title: "Earnings",
+            path: "/creator/earnings",
+            icon: "fas fa-wallet",
+        },
+    ];
+
+    // Brand Navigation
+    const brandMenu = [
+        {
+            title: "Dashboard",
+            path: "/dashboard/brand",
+            icon: "fas fa-th-large",
+        },
+        {
+            title: "Company Profile",
+            path: "/brand/profile",
+            icon: "fas fa-building",
+        },
+        {
+            title: "Discover Creators",
+            path: "/brand/discover-creators",
+            icon: "fas fa-users",
+        },
+        {
+            title: "My Campaigns",
+            path: "/brand/campaigns",
+            icon: "fas fa-bullhorn",
+        },
+        {
+            title: "Requests",
+            path: "/brand/requests",
+            icon: "fas fa-envelope",
+        },
+        {
+            title: "Collaborations",
+            path: "/brand/collaborations",
+            icon: "fas fa-handshake",
+        },
+        {
+            title: "Payments",
+            path: "/brand/payments",
+            icon: "fas fa-wallet",
+        },
+    ];
+
+    const menuItems = userRole === "brand" ? brandMenu : creatorMenu;
+
+    // Logout
+    const handleLogout = () => {
+        navigate("/login");
+    };
+
+    return (
+        <aside className="dashboard-sidebar">
+
+            {/* Logo */}
+            <div className="dashboard-sidebar-logo">
+
+                <NavLink to="/">
+                    <img src={logo} alt="Aakivo Logo" />
+                </NavLink>
+
+                <span>
+                    {userRole === "brand" ? "Brand Panel" : "Creator Panel"}
+                </span>
+
+            </div>
+
+            {/* Navigation */}
+            <nav className="dashboard-sidebar-nav">
+
+                <p className="dashboard-sidebar-label">
+                    MAIN MENU
+                </p>
+
+                <ul>
+                    {menuItems.map((item) => (
+                        <li key={item.path}>
+
+                            <NavLink
+                                to={item.path}
+                                end={item.title === "Dashboard"}
+                                className={({ isActive }) =>
+                                    isActive
+                                        ? "dashboard-sidebar-link active"
+                                        : "dashboard-sidebar-link"
+                                }
+                            >
+
+                                <i className={item.icon}></i>
+
+                                <span>{item.title}</span>
+
+                            </NavLink>
+
+                        </li>
+                    ))}
+                </ul>
+
+            </nav>
+
+            {/* Bottom Navigation */}
+            <div className="dashboard-sidebar-bottom">
+
+                <NavLink
+                    to={`/${userRole}/settings`}
+                    className={({ isActive }) =>
+                        isActive
+                            ? "dashboard-sidebar-link active"
+                            : "dashboard-sidebar-link"
+                    }
+                >
+                    <i className="fas fa-cog"></i>
+                    <span>Settings</span>
+                </NavLink>
+
+                <button
+                    type="button"
+                    className="dashboard-sidebar-logout"
+                    onClick={handleLogout}
+                >
+                    <i className="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </button>
+
+            </div>
+
+        </aside>
+    );
+}
+
+export default Sidebar;

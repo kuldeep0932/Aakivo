@@ -1,4 +1,4 @@
-import { Link, NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import { useState } from "react";
 import logo from "../assets/images/aakivo-logo.png";
 import login_bg from "../assets/images/login_bg.png";
@@ -7,6 +7,9 @@ function Register() {
 
     const [showPassword, setShowPassword] = useState(false);
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+
+    const navigate = useNavigate();
+    const [role, setRole] = useState("");
 
     return (
         <section className="login-page">
@@ -42,16 +45,23 @@ function Register() {
                             <div className="login-input-wrapper">
                                 <i className="fas fa-users"></i>
 
-                                <select required defaultValue="">
+                                <select
+                                    required
+                                    value={role}
+                                    onChange={(e) => setRole(e.target.value)}
+                                >
                                     <option value="" disabled>
                                         Select your role
                                     </option>
+
                                     <option value="creator">
                                         Register as Creator
                                     </option>
+
                                     <option value="brand">
                                         Register as Brand
                                     </option>
+
                                 </select>
                             </div>
 
@@ -148,7 +158,19 @@ function Register() {
                         </div>
 
                         {/* Create Account Button */}
-                        <button type="submit" className="login-submit-btn">
+                        <button
+                            type="button"
+                            className="login-submit-btn"
+                            onClick={() => {
+                                if (role === "creator") {
+                                    navigate("/profile/creator-profile-setup");
+                                }
+                                else if (role === "brand") {
+                                    navigate("/profile/brand-profile-setup");
+                                }
+                            }}
+                            disabled={!role}
+                        >
                             Create Account
                             <i className="fas fa-arrow-right"></i>
                         </button>
@@ -165,7 +187,7 @@ function Register() {
                             <p>Already have an account?</p>
 
                             <NavLink
-                                    to="/login">
+                                to="/login">
                                 Sign In
                                 <i className="fas fa-arrow-right"></i>
                             </NavLink>

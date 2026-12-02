@@ -34,7 +34,7 @@ const BreadcrumbBanner = ({
                             >
                                 {index === 0 && (
                                     <span className="breadcrumb-home-icon">
-                                        <i class="fa-regular fa-house"></i>
+                                        <i className="fa-regular fa-house"></i>
                                     </span>
                                 )}
 

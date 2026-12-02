@@ -1,0 +1,165 @@
+/* ========================================
+   DASHBOARD STATS GRID
+======================================== */
+
+.dashboard-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+
+/* ========================================
+   DASHBOARD STATS CARD
+======================================== */
+
+.dashboard-stats-card {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    grid-template-rows: auto auto auto;
+    column-gap: 16px;
+    align-items: start;
+    padding: 18px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+}
+
+.dashboard-stats-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+
+/* ========================================
+   CARD HEADER
+======================================== */
+
+.dashboard-stats-header {
+    display: contents;
+}
+
+
+/* ========================================
+   STATS ICON
+======================================== */
+
+.dashboard-stats-icon {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-radius: 18px;
+    font-size: 26px;
+}
+
+
+/* ========================================
+   STATS CONTENT
+======================================== */
+
+.dashboard-stats-content {
+    display: contents;
+}
+
+.dashboard-stats-content p {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0 0 5px;
+    color: var(--color-brand-dark);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.dashboard-stats-content h3 {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0;
+    color: var(--color-brand-dark);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.dashboard-stats-content h3 span{
+    margin: 0;
+}
+
+.dashboard-stats-content span {
+    grid-column: 2;
+    grid-row: 3;
+    margin-top: 8px;
+    color: var(--text-color);
+    font-size: 12px;
+}
+
+
+/* ========================================
+   PERCENTAGE CHANGE
+======================================== */
+
+.dashboard-stats-change {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.dashboard-stats-change.up {
+    color: #20a565;
+}
+
+.dashboard-stats-change.down {
+    color: #e74c3c;
+}
+
+.dashboard_content_dash {
+    padding: 30px;
+}
+
+.dashboard_content_dash .dashboard-header-welcome {
+    margin-bottom: 30px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1200px) {
+    .dashboard-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .dashboard-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-stats-card {
+        padding: 16px;
+    }
+
+    .dashboard-stats-icon {
+        width: 52px;
+        height: 52px;
+        font-size: 22px;
+    }
+
+    .dashboard-stats-content h3 {
+        font-size: 25px;
+    }
+}
