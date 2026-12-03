@@ -4987,7 +4987,7 @@ select.ak-form-control {
 
 .dashboard-main {
   width: 100%;
-  background: var(--color-border-light);
+  background: var(--color-background);
 }
 
 /* ========================================

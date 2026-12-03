@@ -17,6 +17,7 @@ import CreatorProfileForm from "../components/profile/CreatorProfileForm.jsx";
 
 // Dashboard pages
 import CreatorDashboard from "../pages/creator/CreatorDashboard.jsx";
+import CreatorDashProfile from "../pages/creator/CreatorDashProfile.jsx"
 import BrandDashboard from "../pages/brand/BrandDashboard.jsx";
 
 function AppRoutes() {
@@ -48,12 +49,17 @@ function AppRoutes() {
             />
             */}
 
-            {/* Dashboard */}
+            {/* creator dashboard */}
             <Route
                 path="/dashboard/creator"
                 element={<CreatorDashboard />}
             />
+            <Route
+                path="/dashboard/creator/profile"
+                element={<CreatorDashProfile />}
+            />
 
+            {/* brand dashboard */}
             <Route
                 path="/dashboard/brand"
                 element={<BrandDashboard />}

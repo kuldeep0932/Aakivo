@@ -4,6 +4,9 @@ import StatsCard from "../../components/dashboard/StatsCard.jsx";
 import CampaignPerformance from "../../components/dashboard/CampaignPerformance.jsx";
 import ActiveCampaigns from "../../components/dashboard/ActiveCampaigns.jsx";
 import BrowseCreator from "../../components/dashboard/BrowseCreator.jsx";
+import BrandRecentActivity from "../../components/dashboard/BrandRecentActivity.jsx";
+import BrandRecommendedCreators from "../../components/dashboard/BrandRecommendedCreators.jsx";
+import BrandQuickActions from "../../components/dashboard/BrandQuickActions.jsx";
 
 
 function BrandDashboard(role = "brand",
@@ -85,7 +88,10 @@ function BrandDashboard(role = "brand",
                         <CampaignPerformance />
                         <BrowseCreator />
                     </div>
+                        <BrandQuickActions />
                         <ActiveCampaigns />
+                        <BrandRecentActivity />
+                        <BrandRecommendedCreators />
                 </div>
 
             </main>

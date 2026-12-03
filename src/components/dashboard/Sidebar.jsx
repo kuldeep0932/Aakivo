@@ -24,7 +24,7 @@ function Sidebar({ role }) {
         },
         {
             title: "My Profile",
-            path: "/creator/profile",
+            path: "/dashboard/creator/profile",
             icon: "fas fa-user",
         },
         {

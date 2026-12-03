@@ -1,5 +1,5 @@
-
 import { Link } from "react-router-dom";
+import BrowserCreator from "../../assets/images/browse-influencer.png"
 
 function BrowseCreator() {
     return (
@@ -25,7 +25,7 @@ function BrowseCreator() {
 
             <div className="brand-creator-banner-image">
                 <img
-                    src="/src/assets/images/creator-banner.png"
+                    src={BrowserCreator}
                     alt="Creator holding a megaphone"
                 />
             </div>
