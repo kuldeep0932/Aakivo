@@ -90,7 +90,8 @@
     align-items: center;
     justify-content: space-between;
 }
-.dashboard-stats-content h3 span{
+
+.dashboard-stats-content h3 span {
     margin: 0;
 }
 
@@ -128,10 +129,1232 @@
 
 .dashboard_content_dash {
     padding: 30px;
+    background: var(--color-border-light);
 }
 
 .dashboard_content_dash .dashboard-header-welcome {
     margin-bottom: 30px;
+}
+
+.dashboard-main-content {
+    margin-block: 16px;
+}
+
+/* ========================================
+   EARNINGS OVERVIEW
+======================================== */
+
+.dashboard-earnings-card {
+    padding: var(--spacing-lg);
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    min-width: 0;
+}
+
+
+/* Header */
+
+.dashboard-earnings-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.dashboard-earnings-title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.dashboard-earnings-title i {
+    color: var(--color-primary);
+    font-size: var(--font-size-xl);
+}
+
+.dashboard-earnings-title h3 {
+    margin: 0;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-bold);
+}
+
+
+/* Period Filters */
+
+.dashboard-earnings-filters {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.dashboard-earnings-filters button {
+    padding: 9px 15px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--color-text-primary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.dashboard-earnings-filters button:hover,
+.dashboard-earnings-filters button.active {
+    background: var(--color-primary-soft);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    font-weight: var(--font-semibold);
+}
+
+
+/* Chart Layout */
+
+
+.dashboard-chart-y-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 23px;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+}
+
+.dashboard-chart-area {
+    position: relative;
+    min-width: 0;
+    height: 205px;
+}
+
+.dashboard-chart-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+
+/* Grid Lines */
+
+.dashboard-chart-gridline {
+    stroke: var(--color-border);
+    stroke-width: 1;
+}
+
+
+/* Earnings Line */
+
+.dashboard-chart-line {
+    fill: none;
+    stroke: var(--color-primary);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* Chart Points */
+
+.dashboard-chart-point {
+    fill: var(--color-primary);
+    stroke: var(--color-white);
+    stroke-width: 1.5;
+}
+
+
+/* Earnings Tooltip */
+
+.dashboard-chart-tooltip {
+    position: absolute;
+    transform: translate(-50%, -125%);
+    padding: 7px 12px;
+    background: var(--gradient-primary);
+    color: var(--color-text-white);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-bold);
+    border-radius: var(--radius-md);
+    white-space: nowrap;
+    z-index: 2;
+}
+
+
+/* X Axis */
+
+.dashboard-chart-x-axis {
+    grid-column: 2;
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-xs);
+    padding-top: var(--spacing-sm);
+    color: var(--color-text-primary);
+    font-size: var(--font-size-xs);
+}
+
+
+
+/* ========================================
+   RECENT ACTIVITY
+======================================== */
+
+.dashboard-activity-card {
+    padding: 24px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+
+/* Header */
+
+.dashboard-activity-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.dashboard-activity-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dashboard-activity-title>i {
+    color: var(--color-primary);
+    font-size: 24px;
+}
+
+.dashboard-activity-title h3 {
+    margin: 0;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-bold);
+}
+
+.dashboard-activity-view-all {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+    text-decoration: none;
+}
+
+.dashboard-activity-view-all:hover {
+    color: var(--color-primary-hover);
+}
+
+
+/* Activity List */
+
+.dashboard-activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.dashboard-activity-item:first-child {
+    padding-top: 4px;
+}
+
+.dashboard-activity-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+
+/* Activity Icon */
+
+.dashboard-activity-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    font-size: 20px;
+}
+
+.dashboard-activity-icon.brand {
+    background: var(--color-primary-dark);
+    color: var(--color-white);
+}
+
+.dashboard-activity-icon.collaboration {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.dashboard-activity-icon.earning {
+    background: var(--color-warning-soft);
+    color: var(--color-warning);
+}
+
+
+/* Activity Content */
+
+.dashboard-activity-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.dashboard-activity-content h4 {
+    margin: 2px 0 4px;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-medium);
+    line-height: 1.5;
+}
+
+.dashboard-activity-content span {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+
+/* Activity Status */
+
+.dashboard-activity-status {
+    flex-shrink: 0;
+    padding: 7px 14px;
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+}
+
+.dashboard-activity-status.brand,
+.dashboard-activity-status.earning {
+    background: var(--color-primary-soft);
+    color: var(--color-primary-dark);
+}
+
+.dashboard-activity-status.collaboration {
+    background: var(--color-success-soft);
+    color: var(--color-success);
+}
+
+.dashboard-main-content{
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+
+/* ========================================
+   UPCOMING COLLABORATIONS
+======================================== */
+
+.dashboard-collaborations-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+
+/* Header */
+
+.dashboard-collaborations-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.dashboard-collaborations-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--color-primary);
+}
+
+.dashboard-collaborations-title i {
+    font-size: 21px;
+}
+
+.dashboard-collaborations-title h3 {
+    margin: 0;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-semibold);
+}
+
+
+/* View All Button */
+
+.dashboard-collaborations-view-all {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: var(--radius-md);
+    color: var(--color-text-white);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.dashboard-collaborations-view-all:hover {
+    background: var(--color-primary-hover);
+    box-shadow: var(--shadow-primary);
+}
+
+
+/* Table Wrapper */
+
+.dashboard-collaborations-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* Table */
+
+.dashboard-collaborations-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.dashboard-collaborations-table th {
+    padding: 13px 24px;
+    background: var(--color-surface-secondary);
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+    white-space: nowrap;
+}
+
+.dashboard-collaborations-table td {
+    padding: 10px 24px;
+    border-bottom: 1px solid var(--color-border-light);
+    color: var(--color-text-primary);
+    font-size: var(--font-size-sm);
+    white-space: nowrap;
+}
+
+.dashboard-collaborations-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Brand */
+
+.dashboard-collaboration-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: var(--font-medium);
+}
+
+.dashboard-collaboration-avatar {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-full);
+    color: var(--color-text-white);
+    font-weight: var(--font-semibold);
+}
+
+
+/* Date */
+
+.dashboard-collaboration-date {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--color-text-primary);
+}
+
+.dashboard-collaboration-date i {
+    color: var(--color-text-secondary);
+}
+
+
+/* Status */
+
+.dashboard-collaboration-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+}
+
+.dashboard-collaboration-status.confirmed {
+    background: var(--color-success-soft);
+    color: var(--color-success);
+}
+
+.dashboard-collaboration-status.pending {
+    background: var(--color-info-soft);
+    color: var(--color-info);
+}
+
+.dashboard-collaboration-status.review {
+    background: var(--color-warning-soft);
+    color: var(--color-warning);
+}
+
+
+/* Action Button */
+
+.dashboard-collaboration-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 7px 13px;
+    background: transparent;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.dashboard-collaboration-action:hover {
+    background: var(--color-primary-soft);
+}
+
+
+/* ========================================
+   DASHBOARD QUICK ACTIONS
+======================================== */
+
+.dashboard-quick-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    margin-top: 16px;
+}
+
+/* Section Headers */
+
+.dashboard-quick-header,
+.dashboard-opportunities-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.dashboard-quick-header h3,
+.dashboard-opportunities-header h3 {
+    margin: 0 0 var(--spacing-xs);
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-bold);
+}
+
+.dashboard-quick-header p,
+.dashboard-opportunities-header p {
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+
+/* Quick Actions Grid */
+
+.dashboard-quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-md);
+}
+
+.dashboard-quick-card {
+    padding: var(--spacing-lg);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+}
+
+.dashboard-quick-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-primary);
+}
+
+.dashboard-quick-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--spacing-md);
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-lg);
+}
+
+.dashboard-quick-card h4 {
+    margin: 0 0 var(--spacing-xs);
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-semibold);
+}
+
+.dashboard-quick-card p {
+    min-height: 40px;
+    margin: 0 0 var(--spacing-md);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+}
+
+.dashboard-quick-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    color: var(--color-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+    transition: var(--transition-fast);
+}
+
+.dashboard-quick-link:hover {
+    color: var(--color-primary-dark);
+    gap: 12px;
+}
+
+
+/* ========================================
+   RECOMMENDED OPPORTUNITIES
+======================================== */
+
+.dashboard-opportunities {
+    padding: var(--spacing-lg);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.dashboard-opportunities-header {
+    margin-bottom: var(--spacing-md);
+}
+
+
+/* Opportunity List */
+
+.dashboard-opportunities-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-opportunity-card {
+    display: grid;
+    grid-template-columns: 1.1fr 1.5fr 1fr auto;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.dashboard-opportunity-card:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+
+/* Brand */
+
+.dashboard-opportunity-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    min-width: 0;
+}
+
+.dashboard-opportunity-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-lg);
+}
+
+.dashboard-opportunity-brand h4,
+.dashboard-opportunity-info h4 {
+    margin: 0 0 var(--spacing-xs);
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+}
+
+.dashboard-opportunity-brand span {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+}
+
+
+/* Campaign Information */
+
+.dashboard-opportunity-info p {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+}
+
+.dashboard-opportunity-info p i {
+    color: var(--color-primary);
+}
+
+
+/* Budget */
+
+.dashboard-opportunity-budget span {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+}
+
+.dashboard-opportunity-budget h4 {
+    margin: var(--spacing-xs) 0 0;
+    color: var(--color-success);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+}
+
+
+/* View Details */
+
+.dashboard-opportunity-view {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 10px 14px;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+    white-space: nowrap;
+    transition: var(--transition-normal);
+}
+
+.dashboard-opportunity-view:hover {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+
+
+
+/* ========================================
+   CAMPAIGN PERFORMANCE
+======================================== */
+
+.campaign-performance-card {
+    padding: var(--spacing-lg);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Header */
+
+.campaign-performance-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.campaign-performance-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.campaign-performance-title i {
+    color: var(--color-primary);
+    font-size: 21px;
+}
+
+.campaign-performance-title h3 {
+    margin: 0;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-xl);
+}
+
+/* Period Filters */
+
+.campaign-performance-filters {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.campaign-performance-filters button {
+    padding: 8px 13px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-medium);
+    transition: var(--transition-normal);
+}
+
+.campaign-performance-filters button:hover,
+.campaign-performance-filters button.active {
+    background: var(--color-primary-soft);
+    border-color: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+/* Chart */
+
+.campaign-performance-chart {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* ========================================
+   BRAND DASHBOARD - ACTIVE CAMPAIGNS
+======================================== */
+
+.dashboard-campaigns-section {
+    padding: var(--spacing-lg);
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.dashboard-campaigns-section .dashboard-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.dashboard-campaigns-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-campaign-item {
+    display: grid;
+    grid-template-columns: 2fr 0.8fr 0.8fr 1.2fr auto;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.dashboard-campaign-item:last-child {
+    border-bottom: none;
+}
+
+.dashboard-campaign-info {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.dashboard-campaign-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    font-size: var(--font-size-lg);
+    flex-shrink: 0;
+}
+
+.dashboard-campaign-info h4 {
+    margin: 0 0 var(--spacing-xs);
+    color: var(--color-brand-dark);
+}
+
+.dashboard-campaign-info span,
+.dashboard-campaign-budget span,
+.dashboard-campaign-spent span,
+.dashboard-campaign-progress-info span {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+}
+
+.dashboard-campaign-budget,
+.dashboard-campaign-spent {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.dashboard-campaign-budget strong,
+.dashboard-campaign-spent strong {
+    color: var(--color-text-primary);
+}
+
+.dashboard-campaign-progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-sm);
+}
+
+.dashboard-campaign-progress-info strong {
+    color: var(--color-primary);
+    font-size: var(--font-size-xs);
+}
+
+.dashboard-campaign-progress-bar {
+    height: 7px;
+    overflow: hidden;
+    background: var(--color-surface-secondary);
+    border-radius: var(--radius-full);
+}
+
+.dashboard-campaign-progress-bar div {
+    height: 100%;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-full);
+}
+
+.dashboard-campaign-status {
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+}
+
+.dashboard-campaign-status.active {
+    background: var(--color-success-soft);
+    color: var(--color-success);
+}
+
+.dashboard-campaign-status.pending {
+    background: var(--color-warning-soft);
+    color: var(--color-warning);
+}
+
+
+/* ========================================
+   BRAND CREATOR DISCOVERY BANNER
+======================================== */
+
+.brand-creator-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 285px;
+    padding: 35px 45px;
+    overflow: hidden;
+    background: var(--color-primary-soft);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-xl);
+}
+
+.brand-creator-banner-content {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+}
+
+.brand-creator-banner-content h2 {
+    margin-bottom: 25px;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-bold);
+    line-height: 1.35;
+}
+
+.brand-creator-banner-content .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-creator-banner-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 52%;
+    height: 100%;
+}
+
+.brand-creator-banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+    .brand-creator-banner {
+        min-height: 250px;
+        padding: 28px;
+    }
+
+    .brand-creator-banner-content h2 {
+        font-size: var(--font-size-2xl);
+    }
+
+    .brand-creator-banner-image {
+        width: 48%;
+        opacity: 0.65;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-creator-banner {
+        min-height: 260px;
+        padding: 24px;
+    }
+
+    .brand-creator-banner-content h2 {
+        font-size: var(--font-size-xl);
+    }
+
+    .brand-creator-banner-image {
+        width: 55%;
+        opacity: 0.3;
+    }
+}
+
+
+@media (max-width: 991px) {
+    .dashboard-campaign-item {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .dashboard-campaigns-section {
+        padding: var(--spacing-md);
+    }
+
+    .dashboard-campaign-item {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-md);
+    }
+}
+
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .campaign-performance-card {
+        padding: var(--spacing-md);
+    }
+
+    .campaign-performance-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .campaign-performance-filters {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .dashboard-quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-opportunity-card {
+        grid-template-columns: 1fr 1.3fr;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .dashboard-quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-opportunities {
+        padding: var(--spacing-md);
+    }
+
+    .dashboard-opportunities-header {
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+
+    .dashboard-opportunities-header .gradient-btn a {
+        padding: 10px 12px;
+        white-space: nowrap;
+    }
+
+    .dashboard-opportunity-card {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+
+    .dashboard-opportunity-budget {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .dashboard-opportunity-view {
+        justify-content: center;
+    }
+
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .dashboard-collaborations-header {
+        padding: 16px;
+    }
+
+    .dashboard-collaborations-table th,
+    .dashboard-collaborations-table td {
+        padding: 12px 16px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .dashboard-collaborations-title h3 {
+        font-size: var(--font-size-base);
+    }
+
+    .dashboard-collaborations-view-all {
+        padding: 8px 10px;
+        font-size: var(--font-size-xs);
+    }
+
+}
+
+
+@media (max-width: 1200px) {
+    .dashboard-main-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 991px) {
+    .dashboard-main-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .dashboard-activity-card {
+        padding: 18px;
+    }
+
+    .dashboard-activity-item {
+        gap: 10px;
+    }
+
+    .dashboard-activity-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .dashboard-activity-status {
+        padding: 5px 9px;
+    }
+
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .dashboard-earnings-card {
+        padding: var(--spacing-md);
+    }
+
+    .dashboard-earnings-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-earnings-title h3 {
+        font-size: var(--font-size-lg);
+    }
+
+    .dashboard-chart-area {
+        height: 180px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .dashboard-earnings-filters {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .dashboard-earnings-filters button {
+        padding: 8px 11px;
+        font-size: var(--font-size-xs);
+    }
+
+
+    .dashboard-chart-x-axis {
+        font-size: 10px;
+    }
+
 }
 
 /* ========================================

@@ -1,6 +1,10 @@
 import Sidebar from "../../components/dashboard/Sidebar.jsx";
 import DashboardHeader from "../../components/dashboard/DashboardHeader.jsx";
 import StatsCard from "../../components/dashboard/StatsCard.jsx";
+import EarningsOverview from "../../components/dashboard/EarningsOverview.jsx";
+import RecentActivity from "../../components/dashboard/RecentActivity.jsx";
+import UpcomingCollaborations from "../../components/dashboard/UpcomingCollaborations.jsx";
+import QuickActions from "../../components/dashboard/QuickActions.jsx";
 
 function CreatorDashboard(
     role = "creator",
@@ -78,6 +82,18 @@ function CreatorDashboard(
                             changeType="down"
                             description="Requests awaiting response"
                         />
+
+                    </div>
+
+                    <div className="dashboard-main-content">
+                        <EarningsOverview />
+                        <RecentActivity />
+                    </div>
+
+                    <div className="dashboard-bottom-section">
+
+                        <UpcomingCollaborations />
+                        <QuickActions />
 
                     </div>
                 </div>

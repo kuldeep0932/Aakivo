@@ -1,6 +1,9 @@
 import Sidebar from "../../components/dashboard/Sidebar";
 import DashboardHeader from "../../components/dashboard/DashboardHeader.jsx";
 import StatsCard from "../../components/dashboard/StatsCard.jsx";
+import CampaignPerformance from "../../components/dashboard/CampaignPerformance.jsx";
+import ActiveCampaigns from "../../components/dashboard/ActiveCampaigns.jsx";
+import BrowseCreator from "../../components/dashboard/BrowseCreator.jsx";
 
 
 function BrandDashboard(role = "brand",
@@ -78,6 +81,11 @@ function BrandDashboard(role = "brand",
                         />
 
                     </div>
+                    <div className="dashboard-main-content">
+                        <CampaignPerformance />
+                        <BrowseCreator />
+                    </div>
+                        <ActiveCampaigns />
                 </div>
 
             </main>
