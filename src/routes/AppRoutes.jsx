@@ -19,6 +19,10 @@ import CreatorProfileForm from "../components/profile/CreatorProfileForm.jsx";
 import CreatorDashboard from "../pages/creator/CreatorDashboard.jsx";
 import CreatorDashProfile from "../pages/creator/CreatorDashProfile.jsx"
 import BrandDashboard from "../pages/brand/BrandDashboard.jsx";
+import CreatorPortfolio from "../pages/creator/CreatorPortfolio.jsx";
+import CreatorServices from "../pages/creator/CreatorServices.jsx";
+import CreatorRequests from "../pages/creator/CreatorRequests.jsx";
+import CreatorCollaborations from "../pages/creator/CreatorCollaborations.jsx";
 
 function AppRoutes() {
     return (
@@ -57,6 +61,22 @@ function AppRoutes() {
             <Route
                 path="/dashboard/creator/profile"
                 element={<CreatorDashProfile />}
+            />
+            <Route
+                path="/dashboard/creator/portfolio"
+                element={<CreatorPortfolio />}
+            />
+            <Route
+                path="/dashboard/creator/services"
+                element={<CreatorServices />}
+            />
+            <Route
+                path="/dashboard/creator/requests"
+                element={<CreatorRequests />}
+            />
+            <Route
+                path="/dashboard/creator/collaborations"
+                element={<CreatorCollaborations />}
             />
 
             {/* brand dashboard */}

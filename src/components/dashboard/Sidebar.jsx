@@ -29,22 +29,22 @@ function Sidebar({ role }) {
         },
         {
             title: "My Portfolio",
-            path: "/creator/portfolio",
+            path: "/dashboard/creator/portfolio",
             icon: "fas fa-images",
         },
         {
             title: "Services & Pricing",
-            path: "/creator/services",
+            path: "/dashboard/creator/services",
             icon: "fas fa-tags",
         },
         {
             title: "Requests",
-            path: "/creator/requests",
+            path: "/dashboard/creator/requests",
             icon: "fas fa-envelope",
         },
         {
             title: "Collaborations",
-            path: "/creator/collaborations",
+            path: "/dashboard/creator/collaborations",
             icon: "fas fa-handshake",
         },
         {
