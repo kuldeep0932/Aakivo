@@ -215,112 +215,227 @@ function CreatorServices() {
 
                     </div>
 
-                    {/* Platform Filters */}
-                    <div className="creator-services-toolbar">
+                    <section className="creator-requests-section">
+                        {/* Platform Filters */}
+                        <div className="creator-services-toolbar creator-requests-toolbar">
 
-                        <div>
-                            <h3>My Services</h3>
-                            <p>Choose a platform to view your packages.</p>
+                            <div>
+                                <h3>My Services</h3>
+                                <p>Choose a platform to view your packages.</p>
+                            </div>
+
+                            <div className="creator-services-filters">
+                                {platforms.map(platform => (
+                                    <button
+                                        key={platform}
+                                        className={activePlatform === platform ? "active" : ""}
+                                        onClick={() => setActivePlatform(platform)}
+                                    >
+                                        {platform}
+                                    </button>
+                                ))}
+                            </div>
+
                         </div>
 
-                        <div className="creator-services-filters">
-                            {platforms.map(platform => (
-                                <button
-                                    key={platform}
-                                    className={activePlatform === platform ? "active" : ""}
-                                    onClick={() => setActivePlatform(platform)}
-                                >
-                                    {platform}
-                                </button>
-                            ))}
+
+
+                        {/* Services Table */}
+                        <div className="creator-requests-table-wrapper">
+
+                            {filteredServices.length > 0 ? (
+                                <table className="creator-requests-table">
+
+                                    <thead>
+                                        <tr>
+                                            <th>Platform</th>
+                                            <th>Service</th>
+                                            <th>Description</th>
+                                            <th>Budget</th>
+                                            <th>Deliverables</th>
+                                            <th>Delivery</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody>
+                                        {filteredServices.map(service => (
+                                            <tr key={service.id}>
+
+                                                {/* Platform */}
+                                                <td>
+                                                    <span className="creator-request-platform">
+                                                        <i className={service.icon}></i>
+                                                        {service.platform}
+                                                    </span>
+                                                </td>
+
+                                                {/* Service */}
+                                                <td>
+                                                    <div className="creator-requests-table-campaign">
+                                                        <strong>{service.title}</strong>
+                                                    </div>
+                                                </td>
+
+                                                {/* Description */}
+                                                <td>
+                                                    <p className="creator-requests-table-description">
+                                                        {service.description}
+                                                    </p>
+                                                </td>
+
+                                                {/* Budget */}
+                                                <td>
+                                                    <strong className="creator-requests-table-budget">
+                                                        ₹{service.price.toLocaleString("en-IN")}
+                                                    </strong>
+                                                </td>
+
+                                                {/* Deliverables */}
+                                                <td>
+                                                    <div className="creator-service-table-deliverables">
+                                                        {service.deliverables.map((item, index) => (
+                                                            <span key={index}>
+                                                                <i className="fas fa-check-circle"></i>
+                                                                {item}
+                                                            </span>
+                                                        ))}
+                                                    </div>
+                                                </td>
+
+                                                {/* Delivery */}
+                                                <td>
+                                                    <span className="creator-request-platform">
+                                                        <i className="far fa-clock"></i>
+                                                        {service.delivery}
+                                                    </span>
+                                                </td>
+
+                                                {/* Actions */}
+                                                <td>
+                                                    <div className="creator-requests-table-actions">
+
+                                                        <button
+                                                            type="button"
+                                                            className="creator-request-view"
+                                                            onClick={() => handleEdit(service)}
+                                                            title="Edit Service"
+                                                        >
+                                                            <i className="fas fa-edit"></i>
+                                                        </button>
+
+                                                        <button
+                                                            type="button"
+                                                            className="creator-request-reject"
+                                                            onClick={() => handleDelete(service.id)}
+                                                            title="Delete Service"
+                                                        >
+                                                            <i className="fas fa-trash-alt"></i>
+                                                        </button>
+
+                                                    </div>
+                                                </td>
+
+                                            </tr>
+                                        ))}
+                                    </tbody>
+
+                                </table>
+                            ) : (
+                                <div className="creator-services-empty">
+                                    <i className="fas fa-box-open"></i>
+                                    <h3>No services found</h3>
+                                    <p>Add a service for this platform to get started.</p>
+                                </div>
+                            )}
+
                         </div>
 
-                    </div>
 
-                    {/* Service Cards */}
-                    <div className="creator-services-grid">
+                        {/* Service Cards */}
+                        {/* <div className="creator-services-grid">
 
-                        {filteredServices.map(service => (
+                            {filteredServices.map(service => (
 
-                            <div className="creator-service-card" key={service.id}>
+                                <div className="creator-service-card" key={service.id}>
 
-                                <div className="creator-service-card-top">
+                                    <div className="creator-service-card-top">
 
-                                    <div className="creator-service-platform-icon">
-                                        <i className={service.icon}></i>
+                                        <div className="creator-service-platform-icon">
+                                            <i className={service.icon}></i>
+                                        </div>
+
+                                        <span className="creator-service-platform">
+                                            {service.platform}
+                                        </span>
+
                                     </div>
 
-                                    <span className="creator-service-platform">
-                                        {service.platform}
-                                    </span>
+                                    <h3>{service.title}</h3>
+
+                                    <p className="creator-service-description">
+                                        {service.description}
+                                    </p>
+
+                                    <div className="creator-service-price">
+                                        <h2>
+                                            ₹{service.price.toLocaleString("en-IN")}
+                                        </h2>
+                                        <span> / package</span>
+                                    </div>
+
+                                    <div className="creator-service-deliverables">
+
+                                        <h4>What's Included</h4>
+
+                                        {service.deliverables.map((item, index) => (
+                                            <p key={index}>
+                                                <i className="fas fa-check-circle"></i>
+                                                {item}
+                                            </p>
+                                        ))}
+
+                                    </div>
+
+                                    <div className="creator-service-delivery">
+                                        <i className="far fa-clock"></i>
+                                        Delivery: <strong>{service.delivery}</strong>
+                                    </div>
+
+                                    <div className="creator-service-actions">
+
+                                        <button
+                                            className="btn btn-outline"
+                                            onClick={() => handleEdit(service)}
+                                        >
+                                            <i className="fas fa-edit"></i>
+                                            Edit
+                                        </button>
+
+                                        <button
+                                            className="creator-service-delete"
+                                            onClick={() => handleDelete(service.id)}
+                                            aria-label={`Delete ${service.title}`}
+                                        >
+                                            <i className="fas fa-trash-alt"></i>
+                                        </button>
+
+                                    </div>
 
                                 </div>
 
-                                <h3>{service.title}</h3>
+                            ))}
 
-                                <p className="creator-service-description">
-                                    {service.description}
-                                </p>
-
-                                <div className="creator-service-price">
-                                    <h2>
-                                        ₹{service.price.toLocaleString("en-IN")}
-                                    </h2>
-                                    <span> / package</span>
+                            {filteredServices.length === 0 && (
+                                <div className="creator-services-empty">
+                                    <i className="fas fa-box-open"></i>
+                                    <h3>No services found</h3>
+                                    <p>Add a service for this platform to get started.</p>
                                 </div>
+                            )}
 
-                                <div className="creator-service-deliverables">
-
-                                    <h4>What's Included</h4>
-
-                                    {service.deliverables.map((item, index) => (
-                                        <p key={index}>
-                                            <i className="fas fa-check-circle"></i>
-                                            {item}
-                                        </p>
-                                    ))}
-
-                                </div>
-
-                                <div className="creator-service-delivery">
-                                    <i className="far fa-clock"></i>
-                                    Delivery: <strong>{service.delivery}</strong>
-                                </div>
-
-                                <div className="creator-service-actions">
-
-                                    <button
-                                        className="btn btn-outline"
-                                        onClick={() => handleEdit(service)}
-                                    >
-                                        <i className="fas fa-edit"></i>
-                                        Edit
-                                    </button>
-
-                                    <button
-                                        className="creator-service-delete"
-                                        onClick={() => handleDelete(service.id)}
-                                        aria-label={`Delete ${service.title}`}
-                                    >
-                                        <i className="fas fa-trash-alt"></i>
-                                    </button>
-
-                                </div>
-
-                            </div>
-
-                        ))}
-
-                        {filteredServices.length === 0 && (
-                            <div className="creator-services-empty">
-                                <i className="fas fa-box-open"></i>
-                                <h3>No services found</h3>
-                                <p>Add a service for this platform to get started.</p>
-                            </div>
-                        )}
-
-                    </div>
-
+                        </div> */}
+                    </section>
                     {/* Add / Edit Modal */}
                     {showForm && (
                         <div

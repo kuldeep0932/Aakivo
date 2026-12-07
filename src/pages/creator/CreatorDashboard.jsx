@@ -29,10 +29,7 @@ function CreatorDashboard(
             <Sidebar role="creator" />
 
             <main className="dashboard-main">
-                <DashboardHeader
-                    role="creator"
-                    userName="Kuldeep"
-                />
+                <DashboardHeader role="creator" userName="Kuldeep"/>
                 <div className="dashboard_content_dash">
                     <div className="dashboard-header-welcome">
 
