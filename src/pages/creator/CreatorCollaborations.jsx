@@ -228,111 +228,111 @@ function CreatorCollaborations() {
 
                         {/* Table */}
                         <div className="creator-requests-table-wrapper">
-    <table className="creator-requests-table">
-        <thead>
-            <tr>
-                <th>Brand & Campaign</th>
-                <th>Platform</th>
-                <th>Budget</th>
-                <th>Deadline</th>
-                <th>Progress</th>
-                <th>Status</th>
-                <th>Actions</th>
-            </tr>
-        </thead>
+                            <table className="creator-requests-table">
+                                <thead>
+                                    <tr>
+                                        <th>Brand & Campaign</th>
+                                        <th>Platform</th>
+                                        <th>Budget</th>
+                                        <th>Deadline</th>
+                                        <th>Progress</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
 
-        <tbody>
-            {filteredCollaborations.map((item) => (
-                <tr key={item.id}>
-                    <td>
-                        <div className="creator-requests-table-brand">
-                            <div className="creator-request-brand-avatar">
-                                {item.brand.charAt(0)}
-                            </div>
+                                <tbody>
+                                    {filteredCollaborations.map((item) => (
+                                        <tr key={item.id}>
+                                            <td>
+                                                <div className="creator-requests-table-brand">
+                                                    <div className="creator-request-brand-avatar">
+                                                        {item.brand.charAt(0)}
+                                                    </div>
 
-                            <div>
-                                <h4>{item.brand}</h4>
-                                <p>{item.campaign}</p>
-                            </div>
-                        </div>
-                    </td>
+                                                    <div>
+                                                        <h4>{item.brand}</h4>
+                                                        <p>{item.campaign}</p>
+                                                    </div>
+                                                </div>
+                                            </td>
 
-                    <td>
-                        <span className="creator-request-platform">
-                            {item.platform === "Instagram" && (
-                                <i className="fab fa-instagram"></i>
+                                            <td>
+                                                <span className="creator-request-platform">
+                                                    {item.platform === "Instagram" && (
+                                                        <i className="fab fa-instagram"></i>
+                                                    )}
+                                                    {item.platform === "YouTube" && (
+                                                        <i className="fab fa-youtube"></i>
+                                                    )}
+                                                    {item.platform === "Facebook" && (
+                                                        <i className="fab fa-facebook-f"></i>
+                                                    )}
+                                                    {item.platform}
+                                                </span>
+                                            </td>
+
+                                            <td>
+                                                <strong className="creator-requests-table-budget">
+                                                    {formatPrice(item.budget)}
+                                                </strong>
+                                            </td>
+
+                                            <td>{item.deadline}</td>
+
+                                            <td>
+                                                <div className="creator-collaboration-progress">
+                                                    <div className="creator-collaboration-progress-info">
+                                                        <span>{item.progress}%</span>
+                                                    </div>
+
+                                                    <div className="creator-collaboration-progress-track">
+                                                        <div
+                                                            className="creator-collaboration-progress-fill"
+                                                            style={{ width: `${item.progress}%` }}
+                                                        ></div>
+                                                    </div>
+                                                </div>
+                                            </td>
+
+                                            <td>
+                                                <span
+                                                    className={`request-status ${getStatusClass(
+                                                        item.status
+                                                    )}`}
+                                                >
+                                                    {item.status}
+                                                </span>
+                                            </td>
+
+                                            <td>
+                                                <div className="creator-requests-table-actions">
+                                                    <button
+                                                        type="button"
+                                                        className="creator-request-view"
+                                                        title="View Details"
+                                                        aria-label={`View ${item.campaign}`}
+                                                        onClick={() =>
+                                                            setSelectedCollaboration(item)
+                                                        }
+                                                    >
+                                                        <i className="fas fa-eye"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+
+                            {filteredCollaborations.length === 0 && (
+                                <div className="creator-collaborations-empty">
+                                    <i className="fas fa-folder-open"></i>
+                                    <h4>No collaborations found</h4>
+                                    <p>There are no collaborations under this filter.</p>
+                                </div>
                             )}
-                            {item.platform === "YouTube" && (
-                                <i className="fab fa-youtube"></i>
-                            )}
-                            {item.platform === "Facebook" && (
-                                <i className="fab fa-facebook-f"></i>
-                            )}
-                            {item.platform}
-                        </span>
-                    </td>
-
-                    <td>
-                        <strong className="creator-requests-table-budget">
-                            {formatPrice(item.budget)}
-                        </strong>
-                    </td>
-
-                    <td>{item.deadline}</td>
-
-                    <td>
-                        <div className="creator-collaboration-progress">
-                            <div className="creator-collaboration-progress-info">
-                                <span>{item.progress}%</span>
-                            </div>
-
-                            <div className="creator-collaboration-progress-track">
-                                <div
-                                    className="creator-collaboration-progress-fill"
-                                    style={{ width: `${item.progress}%` }}
-                                ></div>
-                            </div>
                         </div>
-                    </td>
-
-                    <td>
-                        <span
-                            className={`request-status ${getStatusClass(
-                                item.status
-                            )}`}
-                        >
-                            {item.status}
-                        </span>
-                    </td>
-
-                    <td>
-                        <div className="creator-requests-table-actions">
-                            <button
-                                type="button"
-                                className="creator-request-view"
-                                title="View Details"
-                                aria-label={`View ${item.campaign}`}
-                                onClick={() =>
-                                    setSelectedCollaboration(item)
-                                }
-                            >
-                                <i className="fas fa-eye"></i>
-                            </button>
-                        </div>
-                    </td>
-                </tr>
-            ))}
-        </tbody>
-    </table>
-
-    {filteredCollaborations.length === 0 && (
-        <div className="creator-collaborations-empty">
-            <i className="fas fa-folder-open"></i>
-            <h4>No collaborations found</h4>
-            <p>There are no collaborations under this filter.</p>
-        </div>
-    )}
-</div>
                     </section>
 
                     {/* Collaboration Details Modal */}

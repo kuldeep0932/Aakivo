@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import Sidebar from "../../components/dashboard/Sidebar.jsx";
 import DashboardHeader from "../../components/dashboard/DashboardHeader.jsx";
 import StatsCard from "../../components/dashboard/StatsCard.jsx";
@@ -11,6 +12,31 @@ function CreatorDashboard(
     userName = "Kuldeep",
     profileImage = ""
 ) {
+
+    // toggle function
+    const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+
+    const handleToggleSidebar = () => {
+        if (window.innerWidth < 767) {
+            setIsSidebarOpen((prev) => !prev);
+        }
+
+    };
+
+    useEffect(() => {
+        const handleResize = () => {
+            if (window.innerWidth >= 767) {
+                setIsSidebarOpen(false);
+            }
+        };
+
+        window.addEventListener("resize", handleResize);
+        return () => window.removeEventListener("resize", handleResize);
+    }, []);
+
+
+
+
     const userRole = role === "brand" ? "Brand" : "Creator";
 
     const initials = userName
@@ -26,10 +52,11 @@ function CreatorDashboard(
     return (
         <div className="dashboard-layout">
 
-            <Sidebar role="creator" />
+            <Sidebar role="creator" isOpen={isSidebarOpen} />
 
             <main className="dashboard-main">
-                <DashboardHeader role="creator" userName="Kuldeep"/>
+                <DashboardHeader role="creator" userName="Kuldeep" isSidebarOpen={isSidebarOpen}
+                    onToggleSidebar={handleToggleSidebar}/>
                 <div className="dashboard_content_dash">
                     <div className="dashboard-header-welcome">
 

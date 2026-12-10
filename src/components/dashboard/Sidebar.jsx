@@ -4,7 +4,7 @@ import { useContext } from "react";
 import logo from "../../assets/images/aakivo-logo.png";
 // import { AuthContext } from "../../context/AuthContext";
 
-function Sidebar({ role }) {
+function Sidebar({ role, isOpen }) {
 
     const navigate = useNavigate();
 
@@ -49,7 +49,7 @@ function Sidebar({ role }) {
         },
         {
             title: "Earnings",
-            path: "/creator/earnings",
+            path: "/dashboard/creator/earnings",
             icon: "fas fa-wallet",
         },
     ];
@@ -101,7 +101,7 @@ function Sidebar({ role }) {
     };
 
     return (
-        <aside className="dashboard-sidebar">
+        <aside className={`dashboard-sidebar sidebar ${isOpen ? "active" : ""}`}>
 
             {/* Logo */}
             <div className="dashboard-sidebar-logo">
@@ -153,7 +153,7 @@ function Sidebar({ role }) {
             <div className="dashboard-sidebar-bottom">
 
                 <NavLink
-                    to={`/${userRole}/settings`}
+                    to={`/dashboard/${userRole}/settings`}
                     className={({ isActive }) =>
                         isActive
                             ? "dashboard-sidebar-link active"

@@ -6,9 +6,7 @@ function BrowseCreator() {
         <section className="brand-creator-banner">
             <div className="brand-creator-banner-content">
                 <h2>
-                    Find the Perfect
-                    <br />
-                    Creators for Your
+                    Find the Perfect Creators for Your
                     <br />
                     Next Campaign
                 </h2>

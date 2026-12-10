@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react"
 import Sidebar from "../../components/dashboard/Sidebar";
 import DashboardHeader from "../../components/dashboard/DashboardHeader.jsx";
 import StatsCard from "../../components/dashboard/StatsCard.jsx";
@@ -13,6 +14,31 @@ function BrandDashboard(role = "brand",
     userName = "Saanjhi Kalam",
     profileImage = ""
 ) {
+
+    // toggle function
+    const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+
+    const handleToggleSidebar = () => {
+        if (window.innerWidth < 767) {
+            setIsSidebarOpen((prev) => !prev);
+        }
+
+    };
+
+    useEffect(() => {
+        const handleResize = () => {
+            if (window.innerWidth >= 767) {
+                setIsSidebarOpen(false);
+            }
+        };
+
+        window.addEventListener("resize", handleResize);
+        return () => window.removeEventListener("resize", handleResize);
+    }, []);
+
+
+
+
     const userRole = role === "brand" ? "Brand" : "Creator";
 
     const initials = userName
@@ -28,12 +54,14 @@ function BrandDashboard(role = "brand",
     return (
         <div className="dashboard-layout">
 
-            <Sidebar role="brand" />
+            <Sidebar role="brand" isOpen={isSidebarOpen} />
 
             <main className="dashboard-main">
                 <DashboardHeader
                     role="brand"
                     userName="Saanjhi Kalam"
+                    isSidebarOpen={isSidebarOpen}
+                    onToggleSidebar={handleToggleSidebar}
                 />
                 <div className="dashboard_content_dash">
                     <div className="dashboard-header-welcome">
@@ -88,10 +116,10 @@ function BrandDashboard(role = "brand",
                         <CampaignPerformance />
                         <BrowseCreator />
                     </div>
-                        <BrandQuickActions />
-                        <ActiveCampaigns />
-                        <BrandRecentActivity />
-                        <BrandRecommendedCreators />
+                    <BrandQuickActions />
+                    <ActiveCampaigns />
+                    <BrandRecentActivity />
+                    <BrandRecommendedCreators />
                 </div>
 
             </main>

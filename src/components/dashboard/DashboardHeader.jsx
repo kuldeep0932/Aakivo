@@ -6,7 +6,8 @@ import "../../Dashboard.css"
 function DashboardHeader({
     role = "creator",
     userName = "Kuldeep",
-    profileImage = ""
+    profileImage = "",
+    isSidebarOpen, onToggleSidebar
 }) {
 
     const [searchQuery, setSearchQuery] = useState("");
@@ -23,10 +24,10 @@ function DashboardHeader({
         .toUpperCase();
 
     const profilePath = role === "brand"
-        ? "/brand/profile"
-        : "/creator/profile";
+        ? "/dashboard/brand/profile"
+        : "/dashboard/creator/profile";
 
-    const settingsPath = `/${role}/settings`;
+    const settingsPath = `/dashboard/${role}/settings`;
 
     const notifications = [
         {
@@ -78,6 +79,9 @@ function DashboardHeader({
 
                 </div> */}
                 {/* Search */}
+
+
+
                 <div className="dashboard-header-search">
 
                     <i className="fas fa-search"></i>
@@ -100,6 +104,7 @@ function DashboardHeader({
                 {/* Notifications */}
                 <div className="dashboard-header-action">
 
+                    
                     <button
                         type="button"
                         className={`dashboard-header-notification ${showNotifications ? "active" : ""}`}
@@ -183,7 +188,10 @@ function DashboardHeader({
 
                 {/* User Profile */}
                 <div className="dashboard-header-action">
-
+                    <button onClick={onToggleSidebar} className={`toggel_btn dashboard-header-notification ${isSidebarOpen ? "active" : ""}`}>
+                        <i class="fa-solid fa-bars-staggered"></i>
+                        {/* {isSidebarOpen ? "OFF" : "ON"} */}
+                    </button>
                     <button
                         type="button"
                         className={`dashboard-header-profile ${showProfile ? "active" : ""}`}

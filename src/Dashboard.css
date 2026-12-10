@@ -1006,6 +1006,7 @@
 .dashboard-campaign-info h4 {
     margin: 0 0 var(--spacing-xs);
     color: var(--color-brand-dark);
+    font-size: var(--font-size-base);
 }
 
 .dashboard-campaign-info span,
@@ -1098,7 +1099,7 @@
 .brand-creator-banner-content h2 {
     margin-bottom: 25px;
     color: var(--color-brand-dark);
-    font-size: var(--font-size-3xl);
+    font-size: var(--font-size-xl);
     font-weight: var(--font-bold);
     line-height: 1.35;
 }
@@ -1243,7 +1244,7 @@
     margin: 0;
     color: var(--color-text-primary);
     font-weight: var(--font-semibold);
-    font-size: 18px;
+    font-size: var(--font-size-base);
 }
 
 .brand-activity-content p {
@@ -1490,6 +1491,7 @@
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: var(--spacing-md);
+    margin-bottom: 16px;
 }
 
 
@@ -4180,6 +4182,1259 @@
 }
 
 
+/* ========================================
+   CREATOR EARNINGS PAGE
+======================================== */
+
+.creator-earnings-section {
+    padding: var(--spacing-xl) 0 var(--spacing-2xl);
+    background: var(--color-background);
+}
+
+.creator-earnings-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.creator-earnings-label {
+    display: inline-block;
+    color: var(--color-primary);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-bold);
+    letter-spacing: 1.2px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.creator-earnings-heading .section-heading span {
+    color: var(--color-primary);
+}
+
+.creator-earnings-heading .section-subtitle {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   EARNINGS SUMMARY
+======================================== */
+
+.creator-earnings-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.creator-earnings-stat-card {
+    padding: var(--spacing-lg);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+}
+
+.creator-earnings-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.creator-earnings-stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.creator-earnings-stat-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-lg);
+    font-size: 19px;
+}
+
+.creator-earnings-stat-icon.purple {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.creator-earnings-stat-icon.green {
+    background: var(--color-success-soft);
+    color: var(--color-success);
+}
+
+.creator-earnings-stat-icon.orange {
+    background: var(--color-warning-soft);
+    color: var(--color-warning);
+}
+
+.creator-earnings-stat-icon.blue {
+    background: var(--color-info-soft);
+    color: var(--color-info);
+}
+
+.creator-earnings-growth {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--color-success);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+}
+
+.creator-earnings-stat-card>p {
+    margin: 0 0 var(--spacing-sm);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-stat-card h3 {
+    margin: 0 0 var(--spacing-sm);
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-bold);
+}
+
+.creator-earnings-stat-card>span:last-child {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+
+/* ========================================
+   MAIN GRID
+======================================== */
+
+.creator-earnings-main-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+
+/* ========================================
+   COMMON EARNINGS CARDS
+======================================== */
+
+.creator-earnings-chart-card,
+.creator-earnings-withdraw-card,
+.creator-earnings-transactions-card,
+.creator-earnings-payment-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.creator-earnings-chart-card,
+.creator-earnings-transactions-card,
+.creator-earnings-payment-card {
+    padding: var(--spacing-lg);
+}
+
+.creator-earnings-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.creator-earnings-card-header h3 {
+    margin: 0 0 var(--spacing-xs);
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-bold);
+}
+
+.creator-earnings-card-header p {
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+
+/* ========================================
+   EARNINGS CHART
+======================================== */
+
+.creator-earnings-periods {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    background: var(--color-background);
+    border-radius: var(--radius-md);
+}
+
+.creator-earnings-periods button {
+    padding: 7px 11px;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--color-text-secondary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-medium);
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.creator-earnings-periods button.active {
+    background: var(--color-primary);
+    color: var(--color-text-white);
+    box-shadow: var(--shadow-primary);
+}
+
+.creator-earnings-chart {
+    width: 100%;
+    height: 280px;
+    margin-top: var(--spacing-lg);
+}
+
+
+/* ========================================
+   WITHDRAW EARNINGS
+======================================== */
+
+.creator-earnings-withdraw-card {
+    padding: var(--spacing-lg);
+}
+
+.creator-earnings-withdraw-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    font-size: 20px;
+}
+
+.creator-earnings-withdraw-card h3 {
+    margin: 0 0 var(--spacing-sm);
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-lg);
+}
+
+.creator-earnings-withdraw-card>p {
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    line-height: 1.6;
+}
+
+.creator-earnings-available {
+    margin: var(--spacing-lg) 0;
+    padding: var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-background);
+}
+
+.creator-earnings-available span {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+}
+
+.creator-earnings-available h2 {
+    margin: var(--spacing-xs) 0 0;
+    color: var(--color-primary);
+    font-size: var(--font-size-3xl);
+}
+
+.creator-earnings-withdraw-card form label {
+    display: block;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+}
+
+.creator-earnings-input {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 0 var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.creator-earnings-input:focus-within {
+    border-color: var(--color-primary);
+}
+
+.creator-earnings-input>span {
+    color: var(--color-text-secondary);
+    font-weight: var(--font-semibold);
+}
+
+.creator-earnings-input input {
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-text-primary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-withdraw-card form .gradient-btn {
+    width: 100%;
+    margin-top: var(--spacing-md);
+}
+
+.creator-earnings-withdraw-card>small {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: var(--spacing-md);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+
+/* ========================================
+   RECENT TRANSACTIONS
+======================================== */
+
+.creator-earnings-transactions-card {
+    margin-bottom: var(--spacing-lg);
+}
+
+.creator-earnings-view-all,
+.creator-earnings-add-payment {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 9px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.creator-earnings-view-all:hover,
+.creator-earnings-add-payment:hover {
+    background: var(--color-primary-soft);
+    border-color: var(--color-primary);
+}
+
+.creator-earnings-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: var(--spacing-lg);
+}
+
+.creator-earnings-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.creator-earnings-table th {
+    padding: 14px 12px;
+    background: var(--color-background);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+    white-space: nowrap;
+}
+
+.creator-earnings-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--color-border-light);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.creator-earnings-table tbody tr:hover {
+    background: var(--color-background);
+}
+
+.creator-earnings-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 190px;
+}
+
+.creator-earnings-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: var(--radius-md);
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    font-size: 16px;
+}
+
+.creator-earnings-brand strong,
+.creator-earnings-brand span {
+    display: block;
+}
+
+.creator-earnings-brand strong {
+    margin-bottom: 4px;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-brand span {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+.creator-earnings-method {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.creator-earnings-method i {
+    color: var(--color-primary);
+}
+
+.creator-earnings-amount {
+    color: var(--color-brand-dark) !important;
+    font-weight: var(--font-bold);
+    white-space: nowrap;
+}
+
+.creator-earnings-status {
+    display: inline-flex;
+    padding: 6px 10px;
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+}
+
+.creator-earnings-status.completed {
+    background: var(--color-success-soft);
+    color: var(--color-success);
+}
+
+.creator-earnings-status.pending {
+    background: var(--color-warning-soft);
+    color: var(--color-warning);
+}
+
+
+/* ========================================
+   PAYMENT METHODS
+======================================== */
+
+.creator-earnings-payment-card {
+    margin-bottom: var(--spacing-lg);
+}
+
+.creator-earnings-payment-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.creator-earnings-payment-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding: var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition: var(--transition-normal);
+}
+
+.creator-earnings-payment-item:hover {
+    border-color: var(--color-primary);
+    background: var(--color-background);
+}
+
+.creator-earnings-payment-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: var(--radius-md);
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.creator-earnings-payment-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.creator-earnings-payment-info strong,
+.creator-earnings-payment-info span {
+    display: block;
+}
+
+.creator-earnings-payment-info strong {
+    margin-bottom: 4px;
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-payment-info span {
+    overflow: hidden;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xs);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.creator-earnings-primary {
+    padding: 5px 9px;
+    border-radius: var(--radius-full);
+    background: var(--color-success-soft);
+    color: var(--color-success);
+    font-size: 10px;
+    font-weight: var(--font-semibold);
+    white-space: nowrap;
+}
+
+.creator-earnings-payment-edit {
+    border: none;
+    background: transparent;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+}
+
+.creator-earning-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-width: 0;
+    padding: var(--spacing-lg);
+}
+
+.request_widraw_btn {
+    margin-top: 15px;
+    width: 100%;
+}
+
+
+/* Payment Method Dropdown */
+
+.creator-earnings-menu-wrapper {
+    position: relative;
+}
+
+.creator-earnings-payment-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: 190px;
+    padding: 7px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    z-index: 20;
+}
+
+.creator-earnings-payment-menu button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--color-text-primary);
+    font-size: var(--font-size-sm);
+    text-align: left;
+}
+
+.creator-earnings-payment-menu button:hover {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.creator-earnings-payment-menu button.delete {
+    color: var(--color-danger);
+}
+
+
+/* Modal */
+
+.creator-earnings-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(11, 5, 33, 0.55);
+}
+
+.creator-earnings-modal {
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 25px;
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+.creator-earnings-transactions-modal {
+    max-width: 950px;
+}
+
+.creator-earnings-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.creator-earnings-modal-header h3 {
+    margin-bottom: 5px;
+    font-size: var(--font-size-xl);
+}
+
+.creator-earnings-modal-header p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-modal-header>button {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: var(--color-surface-secondary);
+    color: var(--color-text-secondary);
+}
+
+.creator-earnings-payment-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.creator-earnings-payment-tabs button {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-payment-tabs button.active {
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+    border-color: var(--color-primary);
+}
+
+.creator-earnings-form-group {
+    margin-bottom: 16px;
+}
+
+.creator-earnings-form-group label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--color-text-primary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+}
+
+.creator-earnings-form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    outline: none;
+    color: var(--color-text-primary);
+    background: var(--color-white);
+    font-size: var(--font-size-sm);
+}
+
+.creator-earnings-form-group input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+.creator-earnings-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.creator-earnings-transactions-modal .creator-earnings-table-wrapper {
+    overflow-x: auto;
+}
+
+
+/* ========================================
+   CREATOR SETTINGS
+======================================== */
+
+.creator-settings-section {
+    min-height: 100vh;
+    padding: 30px;
+    background: var(--color-background);
+}
+
+
+.creator-settings-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.creator-settings-heading h2 {
+    margin-bottom: 8px;
+}
+
+.creator-settings-heading p {
+    margin: 0;
+}
+
+
+/* ========================================
+   SETTINGS LAYOUT
+======================================== */
+
+.creator-settings-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+
+/* ========================================
+   SETTINGS NAVIGATION
+======================================== */
+
+.creator-settings-nav,
+.creator-settings-card {
+    padding: 24px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.creator-settings-nav h4 {
+    margin-bottom: 18px;
+    font-size: var(--font-size-lg);
+}
+
+.creator-settings-nav button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 6px;
+    border: none;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-medium);
+    text-align: left;
+    transition: var(--transition-normal);
+}
+
+.creator-settings-nav button i {
+    width: 18px;
+    color: var(--color-text-muted);
+}
+
+.creator-settings-nav button:hover,
+.creator-settings-nav button.active {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.creator-settings-nav button.active i {
+    color: var(--color-primary);
+}
+
+
+/* ========================================
+   SETTINGS CONTENT
+======================================== */
+
+.creator-settings-content {
+    min-width: 0;
+}
+
+.creator-settings-card {
+    margin-bottom: 22px;
+}
+
+.creator-settings-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.creator-settings-card-heading h3 {
+    margin-bottom: 5px;
+    font-size: var(--font-size-xl);
+}
+
+.creator-settings-card-heading p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+
+/* ========================================
+   PROFILE IMAGE
+======================================== */
+
+.creator-settings-profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.creator-settings-profile img {
+    width: 85px;
+    height: 85px;
+    border-radius: var(--radius-full);
+    object-fit: cover;
+    border: 3px solid var(--color-primary-soft);
+}
+
+.creator-settings-profile strong {
+    color: var(--color-brand-dark);
+}
+
+.creator-settings-profile p {
+    margin: 5px 0 10px;
+    font-size: var(--font-size-sm);
+}
+
+.creator-settings-profile .btn {
+    cursor: pointer;
+}
+
+
+/* ========================================
+   FORM GRID
+======================================== */
+
+.creator-settings-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+
+/* ========================================
+   SETTINGS ACTIONS
+======================================== */
+
+.creator-settings-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.creator-settings-actions .btn {
+    gap: 9px;
+}
+
+
+/* ========================================
+   SECURITY
+======================================== */
+
+.creator-settings-security-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.creator-settings-security-option h4 {
+    margin-bottom: 6px;
+    font-size: var(--font-size-lg);
+}
+
+.creator-settings-security-option p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+.creator-settings-status {
+    padding: 7px 12px;
+    border-radius: var(--radius-full);
+    background: var(--color-warning-soft);
+    color: var(--color-warning);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   NOTIFICATION & PRIVACY TOGGLES
+======================================== */
+
+.creator-settings-toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 19px 0;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.creator-settings-toggle-row strong {
+    color: var(--color-brand-dark);
+    font-size: var(--font-size-sm);
+}
+
+.creator-settings-toggle-row p {
+    margin: 5px 0 0;
+    font-size: var(--font-size-xs);
+}
+
+
+/* Toggle Switch */
+
+.creator-settings-switch {
+    position: relative;
+    flex-shrink: 0;
+    width: 46px;
+    height: 25px;
+}
+
+.creator-settings-switch input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
+
+.creator-settings-switch span {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-full);
+    background: var(--color-surface-secondary);
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.creator-settings-switch span::before {
+    content: "";
+    position: absolute;
+    width: 19px;
+    height: 19px;
+    left: 3px;
+    top: 3px;
+    border-radius: 50%;
+    background: var(--color-white);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+}
+
+.creator-settings-switch input:checked+span {
+    background: var(--gradient-primary);
+}
+
+.creator-settings-switch input:checked+span::before {
+    transform: translateX(21px);
+}
+
+
+/* ========================================
+   DANGER ZONE
+======================================== */
+
+.creator-settings-danger {
+    border-color: var(--color-danger-soft);
+}
+
+.creator-settings-danger .creator-settings-card-heading h3 {
+    color: var(--color-danger);
+}
+
+.creator-settings-danger-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 22px;
+    border-radius: var(--radius-md);
+    background: var(--color-danger-soft);
+}
+
+.creator-settings-danger-content>i {
+    color: var(--color-danger);
+    font-size: 21px;
+}
+
+.creator-settings-danger-content strong {
+    color: var(--color-danger);
+    font-size: var(--font-size-sm);
+}
+
+.creator-settings-danger-content p {
+    margin: 6px 0 0;
+    font-size: var(--font-size-sm);
+}
+
+.creator-settings-delete-btn {
+    padding: 11px 20px;
+    border: 1px solid var(--color-danger);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    color: var(--color-danger);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-semibold);
+    transition: var(--transition-normal);
+}
+
+.creator-settings-delete-btn:hover {
+    background: var(--color-danger);
+    color: var(--color-white);
+}
+
+.creator-settings-form-grid .ak-form-control {
+    padding: 0 16px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 991px) {
+
+    .creator-settings-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .creator-settings-nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .creator-settings-nav h4 {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .creator-settings-section {
+        padding: 20px 14px;
+    }
+
+    .creator-settings-nav {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .creator-settings-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .creator-settings-card {
+        padding: 18px;
+    }
+
+    .creator-settings-profile {
+        align-items: flex-start;
+        gap: 13px;
+    }
+
+    .creator-settings-profile img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .creator-settings-toggle-row {
+        gap: 12px;
+    }
+
+    .creator-settings-security-option {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 576px) {
+    .creator-earnings-modal {
+        padding: 18px;
+    }
+
+    .creator-earnings-payment-tabs {
+        flex-direction: column;
+    }
+
+    .creator-earnings-modal-actions {
+        flex-wrap: wrap;
+    }
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1100px) {
+    .creator-earnings-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .creator-earnings-main-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(min-width: 768px) {
+    .toggel_btn {
+        display: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .creator-earnings-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .creator-earnings-heading>.gradient-btn {
+        align-self: flex-start;
+    }
+
+    .creator-earnings-payment-list {
+        grid-template-columns: 1fr;
+    }
+
+    .creator-earnings-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    aside.dashboard-sidebar.sidebar.active {
+        left: 0;
+        top: 0;
+        transition: all ease-in-out .54s;
+    }
+
+    aside.dashboard-sidebar {
+        position: fixed;
+        left: -100%;
+        top: 0;
+        width: 100%;
+        min-width: unset;
+        max-width: 267px !important;
+        transition: all ease-in-out .54s;
+    }
+
+    .dashboard-sidebar-link,
+    .dashboard-sidebar-logout {
+        justify-content: start !important;
+        padding-inline: 20px !important;
+    }
+
+    .dashboard-sidebar-link span,
+    .dashboard-sidebar-logout span {
+        display: block;
+    }
+
+    .dashboard-sidebar-logo img {
+        width: 150px;
+    }
+
+    .dashboard-header-action {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .creator-earnings-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .creator-earnings-chart-card,
+    .creator-earnings-transactions-card,
+    .creator-earnings-payment-card,
+    .creator-earnings-withdraw-card {
+        padding: var(--spacing-md);
+    }
+
+    .creator-earnings-periods {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .creator-earnings-periods button {
+        flex: 1;
+        padding: 7px 5px;
+    }
+
+    .creator-earnings-chart {
+        height: 230px;
+    }
+
+    .creator-earnings-available h2 {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+
 /* Responsive */
 @media (max-width: 1100px) {
     .creator-collaborations-stats {
@@ -4790,6 +6045,10 @@
 @media (max-width: 991px) {
     .dashboard-main-content {
         grid-template-columns: 1fr;
+    }
+
+    .dashboard-campaign-info {
+        grid-column: span 2;
     }
 }
 
