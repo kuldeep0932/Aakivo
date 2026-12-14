@@ -20,8 +20,8 @@ function CampaignCTA() {
                         Start your campaign today and reach
                         a wider audience.
                     </p>
-                    <div class="gradient-btn">
-                        <a href="/campaigns/create">Post a Campaign<i class="fa-solid fa-arrow-right"></i></a>
+                    <div className="gradient-btn">
+                        <a href="/campaigns/create">Post a Campaign<i className="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 

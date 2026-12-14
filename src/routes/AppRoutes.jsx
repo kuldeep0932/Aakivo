@@ -25,6 +25,8 @@ import CreatorRequests from "../pages/creator/CreatorRequests.jsx";
 import CreatorCollaborations from "../pages/creator/CreatorCollaborations.jsx";
 import CreatorEarnings from "../pages/creator/CreatorEarnings.jsx";
 import CreatorSettings from "../pages/creator/CreatorSettings.jsx";
+import BrandCompanyProfile from "../pages/brand/BrandCompanyProfile.jsx";
+import BrandDiscoverCreators from "../pages/brand/BrandDiscoverCreators.jsx";
 
 function AppRoutes() {
     return (
@@ -93,6 +95,14 @@ function AppRoutes() {
             <Route
                 path="/dashboard/brand"
                 element={<BrandDashboard />}
+            />
+            <Route
+                path="/dashboard/brand/company-profile"
+                element={<BrandCompanyProfile />}
+            />
+            <Route
+                path="/dashboard/brand/discover-creators"
+                element={<BrandDiscoverCreators />}
             />
         </Routes>
     );

@@ -189,7 +189,7 @@ function DashboardHeader({
                 {/* User Profile */}
                 <div className="dashboard-header-action">
                     <button onClick={onToggleSidebar} className={`toggel_btn dashboard-header-notification ${isSidebarOpen ? "active" : ""}`}>
-                        <i class="fa-solid fa-bars-staggered"></i>
+                        <i className="fa-solid fa-bars-staggered"></i>
                         {/* {isSidebarOpen ? "OFF" : "ON"} */}
                     </button>
                     <button

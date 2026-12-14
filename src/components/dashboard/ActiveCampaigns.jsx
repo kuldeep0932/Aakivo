@@ -40,7 +40,7 @@ function ActiveCampaigns() {
         <section className="dashboard-campaigns-section">
 
             <div className="dashboard-section-header">
-                <div class="campaign-performance-title"><i class="fas fa-chart-line"></i><h3>Active Campaigns</h3></div>
+                <div className="campaign-performance-title"><i className="fas fa-chart-line"></i><h3>Active Campaigns</h3></div>
 
                 <a href="/brand/campaigns" className="gradient-btn">
                     View All <i className="fas fa-arrow-right"></i>

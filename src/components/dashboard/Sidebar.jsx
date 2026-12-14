@@ -63,12 +63,12 @@ function Sidebar({ role, isOpen }) {
         },
         {
             title: "Company Profile",
-            path: "/brand/profile",
+            path: "/dashboard/brand/company-profile",
             icon: "fas fa-building",
         },
         {
             title: "Discover Creators",
-            path: "/brand/discover-creators",
+            path: "/dashboard/brand/discover-creators",
             icon: "fas fa-users",
         },
         {

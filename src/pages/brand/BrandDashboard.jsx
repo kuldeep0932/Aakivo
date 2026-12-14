@@ -11,7 +11,7 @@ import BrandQuickActions from "../../components/dashboard/BrandQuickActions.jsx"
 
 
 function BrandDashboard(role = "brand",
-    userName = "Saanjhi Kalam",
+    userName = "Aakivo",
     profileImage = ""
 ) {
 
@@ -59,7 +59,7 @@ function BrandDashboard(role = "brand",
             <main className="dashboard-main">
                 <DashboardHeader
                     role="brand"
-                    userName="Saanjhi Kalam"
+                    userName="Aakivo"
                     isSidebarOpen={isSidebarOpen}
                     onToggleSidebar={handleToggleSidebar}
                 />

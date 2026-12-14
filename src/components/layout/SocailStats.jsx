@@ -6,7 +6,7 @@ function SocialStats({ showHeading = false }) {
                 {/* Optional Section Heading */}
                 {showHeading && (
                     <div className="section-heading">
-                        <span class="section-subtitle">beauty and lifestyle influencer</span>
+                        <span className="section-subtitle">beauty and lifestyle influencer</span>
                         <h2>
                             Follow My Journey On All
                             <span> Social Media Channels</span>

@@ -39,7 +39,7 @@ function HowItWorks() {
                                 your campaign is structured for success.
                             </p>
 
-                            <div class="gradient-btn"><a href="/creators">Create Campaign Now</a></div>
+                            <div className="gradient-btn"><a href="/creators">Create Campaign Now</a></div>
 
                            
                         </div>
@@ -89,7 +89,7 @@ function HowItWorks() {
                                 target market.
                             </p>
 
-                            <div class="gradient-btn"><a href="/creators">Find Influencer</a></div>
+                            <div className="gradient-btn"><a href="/creators">Find Influencer</a></div>
 
                         </div>
 
@@ -116,7 +116,7 @@ function HowItWorks() {
                                 maximum impact.
                             </p>
 
-                            <div class="gradient-btn"><a href="/creators">Discover More</a></div>
+                            <div className="gradient-btn"><a href="/creators">Discover More</a></div>
                         </div>
 
                         <div className="works-number">

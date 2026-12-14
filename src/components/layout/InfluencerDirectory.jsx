@@ -23,13 +23,13 @@ function InfluencerDirectory() {
 
                     {/* SEARCH BAR */}
                     <form className="influencer-search-form">
-                        <div class="ak-hero-search">
-                            <div class="ak-search-input">
-                                <i class="fa-solid fa-magnifying-glass"></i>
+                        <div className="ak-hero-search">
+                            <div className="ak-search-input">
+                                <i className="fa-solid fa-magnifying-glass"></i>
                                 <input placeholder="Search creators, categories or locations..." type="text" />
                             </div>
-                            <div class="gradient-btn">
-                                <a href="/discover">Search Creators<i class="fa-solid fa-arrow-right"></i></a>
+                            <div className="gradient-btn">
+                                <a href="/discover">Search Creators<i className="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </form>
