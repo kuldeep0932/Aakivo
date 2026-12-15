@@ -27,8 +27,13 @@ import CreatorEarnings from "../pages/creator/CreatorEarnings.jsx";
 import CreatorSettings from "../pages/creator/CreatorSettings.jsx";
 import BrandCompanyProfile from "../pages/brand/BrandCompanyProfile.jsx";
 import BrandDiscoverCreators from "../pages/brand/BrandDiscoverCreators.jsx";
+import BrandMyCampaigns from "../pages/brand/BrandMyCampaigns.jsx";
+import CreateCampaign from "../pages/brand/CreateCampaign.jsx";
+import BrandManageCampaign from "../pages/brand/BrandManageCampaign.jsx";
+import BrandEditCampaign from "../pages/brand/BrandEditCampaign.jsx";
 
 function AppRoutes() {
+    
     return (
         <Routes>
             {/* Main pages */}
@@ -103,6 +108,22 @@ function AppRoutes() {
             <Route
                 path="/dashboard/brand/discover-creators"
                 element={<BrandDiscoverCreators />}
+            />
+            <Route
+                path="/dashboard/brand/campaigns"
+                element={<BrandMyCampaigns />}
+            />
+            <Route
+                path="/dashboard/brand/create-campaign"
+                element={<CreateCampaign />}
+            />
+            <Route
+                path="/dashboard/brand/campaigns/:id"
+                element={<BrandManageCampaign />}
+            />
+            <Route
+                path="/dashboard/brand/edit-campaign/:id"
+                element={<BrandEditCampaign />}
             />
         </Routes>
     );

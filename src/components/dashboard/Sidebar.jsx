@@ -73,7 +73,7 @@ function Sidebar({ role, isOpen }) {
         },
         {
             title: "My Campaigns",
-            path: "/brand/campaigns",
+            path: "/dashboard/brand/campaigns",
             icon: "fas fa-bullhorn",
         },
         {
