@@ -2,7 +2,7 @@
 import { useState } from "react";
 import DashboardHeader from "../../components/dashboard/DashboardHeader";
 import Sidebar from "../../components/dashboard/Sidebar";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 
 function BrandMyCampaigns() {
 
@@ -126,13 +126,15 @@ function BrandMyCampaigns() {
         (total, item) => total + item.spent, 0
     );
 
+    const navigate = useNavigate();
+
     const handleManageCampaign = (campaign) => {
         localStorage.setItem(
             "selectedBrandCampaign",
             JSON.stringify(campaign)
         );
 
-        window.location.href = `/dashboard/brand/campaigns/${campaign.id}`;
+        navigate(`/dashboard/brand/campaigns/${campaign.id}`);
     };
 
     const handleEditCampaign = (campaign) => {
@@ -141,7 +143,7 @@ function BrandMyCampaigns() {
             JSON.stringify(campaign)
         );
 
-        window.location.href = `/dashboard/brand/edit-campaign/${campaign.id}`;
+        navigate(`/dashboard/brand/edit-campaign/${campaign.id}`);
     };
     return (
         <div className="dashboard-layout">
@@ -161,7 +163,7 @@ function BrandMyCampaigns() {
 
                         {/* Page Heading */}
                         <div className="brand-campaigns-heading creator-profile-heading">
- 
+
                             <div>
                                 <h2>My Campaigns</h2>
                                 <p>
@@ -416,7 +418,6 @@ function BrandMyCampaigns() {
                                                         >
                                                             <i className="fas fa-edit"></i>
                                                         </button>
-
                                                     </div>
                                                 </td>
 
