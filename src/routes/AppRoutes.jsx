@@ -31,6 +31,9 @@ import BrandMyCampaigns from "../pages/brand/BrandMyCampaigns.jsx";
 import CreateCampaign from "../pages/brand/CreateCampaign.jsx";
 import BrandManageCampaign from "../pages/brand/BrandManageCampaign.jsx";
 import BrandEditCampaign from "../pages/brand/BrandEditCampaign.jsx";
+import BrandRequests from "../pages/brand/BrandRequests.jsx";
+import BrandCollaborations from "../pages/brand/BrandCollaborations.jsx";
+import BrandPaymentsBilling from "../pages/brand/BrandPaymentsBilling.jsx";
 
 function AppRoutes() {
     
@@ -124,6 +127,18 @@ function AppRoutes() {
             <Route
                 path="/dashboard/brand/edit-campaign/:id"
                 element={<BrandEditCampaign />}
+            />
+            <Route
+                path="/dashboard/brand/requests"
+                element={<BrandRequests />}
+            />
+            <Route
+                path="/dashboard/brand/collaborations"
+                element={<BrandCollaborations />}
+            />
+            <Route
+                path="/dashboard/brand/payments"
+                element={<BrandPaymentsBilling />}
             />
         </Routes>
     );

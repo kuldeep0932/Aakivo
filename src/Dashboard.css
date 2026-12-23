@@ -7580,7 +7580,8 @@
     gap: 7px;
 }
 
-.brand-campaign-actions button, .brand-campaign-actions a {
+.brand-campaign-actions button,
+.brand-campaign-actions a {
     width: 33px;
     height: 33px;
     display: flex;
@@ -7593,7 +7594,8 @@
     transition: var(--transition-fast);
 }
 
-.brand-campaign-actions button:hover, .brand-campaign-actions a:hover {
+.brand-campaign-actions button:hover,
+.brand-campaign-actions a:hover {
     background: var(--color-primary-soft);
     color: var(--color-primary);
     border-color: var(--color-primary-soft);
@@ -8529,6 +8531,2522 @@
     padding-top: 25px;
     margin-top: 30px;
 }
+
+
+
+/* ========================================
+   BRAND REQUESTS PAGE
+======================================== */
+
+.brand-requests-page {
+    padding: 30px;
+    min-height: calc(100vh - 80px);
+    background: var(--color-background);
+}
+
+/* Page Heading */
+
+.brand-requests-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.brand-requests-eyebrow {
+    display: inline-block;
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 8px;
+}
+
+.brand-requests-heading h1 {
+    margin: 0 0 8px;
+}
+
+.brand-requests-heading p {
+    color: var(--color-text-secondary);
+    margin: 0;
+}
+
+/* ========================================
+   SUMMARY STATISTICS
+======================================== */
+
+.brand-requests-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.brand-request-stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.brand-request-stat-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 19px;
+}
+
+.brand-request-stat-icon.total {
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+}
+
+.brand-request-stat-icon.pending {
+    color: var(--color-warning);
+    background: #FFF5E5;
+}
+
+.brand-request-stat-icon.accepted {
+    color: var(--color-success);
+    background: #EAF8EF;
+}
+
+.brand-request-stat-icon.rejected {
+    color: var(--color-danger);
+    background: #FDECEC;
+}
+
+.brand-request-stat span {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.brand-request-stat h3 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+/* ========================================
+   REQUESTS SECTION
+======================================== */
+
+.brand-requests-section {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.brand-requests-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.brand-requests-section-header h2 {
+    font-size: 20px;
+    margin: 0 0 6px;
+}
+
+.brand-requests-section-header p {
+    font-size: 14px;
+    margin: 0;
+    color: var(--color-text-secondary);
+}
+
+.brand-requests-count {
+    padding: 8px 13px;
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+    border-radius: var(--radius-full);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Search and Filters */
+
+.brand-requests-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.brand-requests-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 330px;
+    max-width: 100%;
+    padding: 0 14px;
+    height: 44px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-text-muted);
+    background: var(--color-surface);
+}
+
+.brand-requests-search:focus-within {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(139, 32, 245, 0.08);
+}
+
+.brand-requests-search input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--color-text);
+    font: inherit;
+}
+
+.brand-requests-search input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.brand-requests-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.brand-request-filter {
+    padding: 9px 15px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    background: var(--color-surface);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.brand-request-filter:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.brand-request-filter.active {
+    color: #fff;
+    background: var(--gradient-primary);
+    border-color: transparent;
+}
+
+/* ========================================
+   REQUESTS TABLE
+======================================== */
+
+.brand-requests-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.brand-requests-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.brand-requests-table th {
+    padding: 15px 13px;
+    color: var(--color-text-secondary);
+    background: #FAF9FC;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.brand-requests-table td {
+    padding: 17px 13px;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: middle;
+}
+
+.brand-requests-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.brand-requests-table tbody tr:hover {
+    background: #FCFAFF;
+}
+
+/* Creator */
+
+.brand-request-creator {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 175px;
+}
+
+.brand-request-avatar {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.brand-request-creator strong {
+    display: block;
+    color: var(--color-text);
+    font-size: 13px;
+    margin-bottom: 4px;
+    white-space: nowrap;
+}
+
+.brand-request-creator span {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+}
+
+.brand-request-campaign {
+    display: block;
+    max-width: 175px;
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.brand-request-platform,
+.brand-request-date {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.brand-request-budget {
+    color: var(--color-primary);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Status */
+
+.brand-request-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 11px;
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.brand-request-status.pending {
+    color: #B7791F;
+    background: #FFF5DF;
+}
+
+.brand-request-status.accepted {
+    color: #16803C;
+    background: #E8F7ED;
+}
+
+.brand-request-status.rejected {
+    color: #C53030;
+    background: #FDECEC;
+}
+
+/* Actions */
+
+.brand-request-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-request-view-btn {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.brand-request-view-btn:hover {
+    color: #fff;
+    background: var(--color-primary);
+}
+
+.brand-requests-empty {
+    height: 180px;
+    text-align: center !important;
+    color: var(--color-text-secondary);
+}
+
+.brand-requests-empty i {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 26px;
+    color: var(--color-primary);
+}
+
+.brand-requests-empty strong,
+.brand-requests-empty span {
+    display: block;
+}
+
+.brand-requests-empty strong {
+    color: var(--color-text);
+    margin-bottom: 5px;
+}
+
+/* ========================================
+   REQUEST DETAILS MODAL
+======================================== */
+
+.brand-request-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(11, 5, 33, 0.58);
+    backdrop-filter: blur(4px);
+}
+
+.brand-request-modal {
+    width: 100%;
+    max-width: 680px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 26px;
+    background: var(--color-surface);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+.brand-request-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand-request-modal-header span {
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.brand-request-modal-header h2 {
+    margin: 7px 0 0;
+}
+
+.brand-request-modal-close {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-secondary);
+    background: #F4F2F7;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.brand-request-modal-close:hover {
+    color: var(--color-danger);
+    background: #FDECEC;
+}
+
+/* Modal Creator */
+
+.brand-request-modal-creator {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand-request-avatar.large {
+    width: 55px;
+    height: 55px;
+    font-size: 16px;
+}
+
+.brand-request-modal-creator>div:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+.brand-request-modal-creator h3 {
+    font-size: 20px;
+    margin: 0 0 4px;
+    color: var(--color-text);
+}
+
+.brand-request-modal-creator span:not(.brand-request-status) {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.brand-request-modal-creator p {
+    margin: 5px 0 0;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+}
+
+/* Creator Statistics */
+
+.brand-request-modal-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand-request-modal-stats div {
+    padding: 13px;
+    background: #FAF9FC;
+    border-radius: var(--radius-md);
+}
+
+.brand-request-modal-stats span,
+.brand-request-detail-grid span {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.brand-request-modal-stats strong,
+.brand-request-detail-grid strong {
+    color: var(--color-text);
+    font-size: 13px;
+}
+
+/* Detail Sections */
+
+.brand-request-detail-section {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand-request-detail-section h4 {
+    font-size: 20px;
+    margin: 0 0 15px;
+    color: var(--color-text);
+}
+
+.brand-request-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.brand-request-deliverables {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.brand-request-deliverables span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    color: var(--color-text);
+    background: #F8F5FC;
+    border-radius: var(--radius-md);
+    font-size: 12px;
+}
+
+.brand-request-deliverables i {
+    color: var(--color-success);
+}
+
+.brand-request-message {
+    margin: 0;
+    padding: 15px;
+    color: var(--color-text-secondary);
+    background: #FAF9FC;
+    border-radius: var(--radius-md);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Modal Footer */
+
+.brand-request-modal-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 22px;
+}
+
+.brand-request-decision-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-request-reject-btn,
+.brand-request-accept-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: var(--radius-md);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.brand-request-reject-btn {
+    color: var(--color-danger);
+    background: #FDECEC;
+    border: 1px solid #F8D1D1;
+}
+
+.brand-request-reject-btn:hover {
+    color: #fff;
+    background: var(--color-danger);
+}
+
+.brand-request-accept-btn {
+    color: #fff;
+    background: var(--gradient-primary);
+    border: 1px solid transparent;
+}
+
+.brand-request-accept-btn:hover {
+    box-shadow: var(--shadow-primary);
+    transform: translateY(-1px);
+}
+
+.brand-request-result {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.brand-request-result.accepted {
+    color: var(--color-success);
+}
+
+.brand-request-result.rejected {
+    color: var(--color-danger);
+}
+
+
+
+/* =========================================
+   BRAND COLLABORATIONS
+========================================= */
+
+.brand-collaborations-section {
+    padding: 35px 30px 60px;
+}
+
+.brand-collaborations-container {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.brand-collaborations-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.brand-collaborations-heading .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+/* Statistics */
+
+.brand-collaborations-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.brand-collaboration-stat-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-lg);
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+}
+
+.brand-collaboration-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.brand-collaboration-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.brand-collaboration-stat-icon.purple {
+    color: #8B20F5;
+    background: #F3E9FF;
+}
+
+.brand-collaboration-stat-icon.green {
+    color: #16A34A;
+    background: #DCFCE7;
+}
+
+.brand-collaboration-stat-icon.blue {
+    color: #2563EB;
+    background: #DBEAFE;
+}
+
+.brand-collaboration-stat-icon.orange {
+    color: #D97706;
+    background: #FEF3C7;
+}
+
+.brand-collaboration-stat-card span {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    display: block;
+}
+
+.brand-collaboration-stat-card h3 {
+    color: var(--color-text-primary);
+    font-size: 24px;
+    margin: 5px 0;
+}
+
+.brand-collaboration-stat-card small {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+/* Table Card */
+
+.brand-collaborations-table-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.brand-collaborations-table-header {
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.brand-collaborations-table-header h3 {
+    color: var(--color-text-primary);
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.brand-collaborations-table-header p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.brand-collaborations-table-header>span {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    padding: 9px 14px;
+    border-radius: var(--radius-full);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Toolbar */
+
+.brand-collaborations-toolbar {
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.brand-collaborations-search {
+    width: 340px;
+    max-width: 100%;
+    height: 44px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    padding: 0 13px;
+    gap: 10px;
+    color: var(--color-text-muted);
+}
+
+.brand-collaborations-search:focus-within {
+    border-color: var(--color-primary);
+}
+
+.brand-collaborations-search input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-text-primary);
+}
+
+.brand-collaborations-search button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: var(--color-text-secondary);
+}
+
+.brand-collaborations-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.brand-collaborations-filters button {
+    border: 1px solid var(--color-border);
+    padding: 9px 15px;
+    border-radius: var(--radius-md);
+    background: white;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    font-family: var(--font-primary);
+    font-size: 12px;
+    transition: var(--transition-fast);
+}
+
+.brand-collaborations-filters button:hover,
+.brand-collaborations-filters button.active {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* Table */
+
+.brand-collaborations-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.brand-collaborations-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1150px;
+}
+
+.brand-collaborations-table thead {
+    background: #FAF9FC;
+}
+
+.brand-collaborations-table th {
+    padding: 16px 14px;
+    text-align: left;
+    color: var(--color-text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.brand-collaborations-table td {
+    padding: 17px 14px;
+    border-top: 1px solid var(--color-border-light);
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.brand-collaborations-table tbody tr:hover {
+    background: #FCFAFF;
+}
+
+/* Creator */
+
+.brand-collaboration-creator {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-collaboration-avatar {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.brand-collaboration-creator strong,
+.brand-collaboration-campaign strong {
+    display: block;
+    color: var(--color-text-primary);
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.brand-collaboration-creator span,
+.brand-collaboration-campaign span {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+/* Platform */
+
+.brand-collaboration-platform {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.brand-collaboration-platform i {
+    color: var(--color-primary);
+    font-size: 15px;
+}
+
+/* Deliverables */
+
+.brand-collaboration-deliverables {
+    color: var(--color-text-secondary);
+}
+
+/* Budget */
+
+.brand-collaboration-budget strong,
+.brand-collaboration-budget span {
+    display: block;
+}
+
+.brand-collaboration-budget strong {
+    color: var(--color-text-primary);
+    margin-bottom: 5px;
+}
+
+.brand-collaboration-budget span {
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+/* Progress */
+
+.brand-collaboration-progress {
+    width: 85px;
+}
+
+.brand-collaboration-progress strong {
+    display: block;
+    color: var(--color-text-primary);
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.brand-collaboration-progress-track {
+    width: 100%;
+    height: 6px;
+    background: #EEEAF4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.brand-collaboration-progress-fill {
+    height: 100%;
+    background: var(--gradient-primary);
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+/* Status */
+
+.brand-collaboration-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: var(--radius-full);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.brand-collaboration-status.active {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.brand-collaboration-status.completed {
+    background: #DBEAFE;
+    color: #1D4ED8;
+}
+
+.brand-collaboration-status.pending {
+    background: #FEF3C7;
+    color: #B45309;
+}
+
+/* Actions */
+
+.brand-collaboration-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.brand-collaboration-actions button {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: white;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.brand-collaboration-actions button:hover {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* Empty State */
+
+.brand-collaborations-empty {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.brand-collaborations-empty>i {
+    font-size: 35px;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.brand-collaborations-empty h4 {
+    color: var(--color-text-primary);
+    margin-bottom: 8px;
+}
+
+.brand-collaborations-empty p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.brand-collaborations-table-footer {
+    padding: 17px 24px;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    border-top: 1px solid var(--color-border-light);
+}
+
+/* =========================================
+   COLLABORATION DETAILS MODAL
+========================================= */
+
+.brand-collaboration-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(11, 5, 33, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.brand-collaboration-modal {
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 28px;
+    box-shadow: var(--shadow-lg);
+}
+
+.brand-collaboration-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.brand-collaboration-modal-header span {
+    color: var(--color-primary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.brand-collaboration-modal-header h3 {
+    color: var(--color-text-primary);
+    margin: 8px 0 4px;
+    font-size: 21px;
+}
+
+.brand-collaboration-modal-header p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.brand-collaboration-modal-header button {
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+.brand-collaboration-modal-campaign {
+    background: var(--color-background);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin: 20px 0;
+}
+
+.brand-collaboration-modal-campaign span,
+.brand-collaboration-modal-grid span {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.brand-collaboration-modal-campaign strong,
+.brand-collaboration-modal-grid strong {
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+.brand-collaboration-modal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 18px;
+    padding: 10px 0 25px;
+}
+
+.brand-collaboration-modal-progress {
+    padding: 18px;
+    background: var(--color-background);
+    border-radius: var(--radius-md);
+}
+
+.brand-collaboration-modal-progress>div:first-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: var(--color-text-primary);
+    font-size: 12px;
+}
+
+.brand-collaboration-modal-progress>div:first-child span {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.brand-collaboration-modal-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.brand-collaboration-modal-status>span:first-child {
+    font-size: 12px;
+    color: var(--color-text-secondary);
+}
+
+.brand-collaboration-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border-light);
+}
+
+.brand-collaboration-modal-footer .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+
+
+/* =========================================
+   BRAND PAYMENTS & BILLING
+========================================= */
+
+.brand-billing-section {
+    padding: 30px 35px 60px;
+    background: var(--color-background);
+    min-height: calc(100vh - 80px);
+}
+
+.brand-billing-container {
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.brand-billing-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.brand-billing-heading .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    white-space: nowrap;
+}
+
+/* =========================================
+   FINANCIAL STATISTICS
+========================================= */
+
+.brand-billing-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.brand-billing-stat-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-lg);
+    padding: 22px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+}
+
+.brand-billing-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.brand-billing-stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 19px;
+}
+
+.brand-billing-stat-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+.brand-billing-stat-icon.purple {
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+}
+
+.brand-billing-stat-icon.orange {
+    color: #D97706;
+    background: #FEF3C7;
+}
+
+.brand-billing-stat-icon.green {
+    color: #16A34A;
+    background: #DCFCE7;
+}
+
+.brand-billing-stat-icon.blue {
+    color: #2563EB;
+    background: #DBEAFE;
+}
+
+.brand-billing-stat-label {
+    color: var(--color-text-muted);
+    font-size: 12px;
+    font-weight: var(--font-semibold);
+    background: var(--color-surface-secondary);
+    padding: 5px 10px;
+    border-radius: var(--radius-full);
+}
+
+.brand-billing-stat-card p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.brand-billing-stat-card h3 {
+    color: var(--color-text-primary);
+    font-size: 25px;
+    font-weight: var(--font-bold);
+    margin-bottom: 6px;
+}
+
+.brand-billing-stat-card>span:last-child {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+/* =========================================
+   OUTSTANDING PAYMENTS
+========================================= */
+
+.brand-billing-outstanding {
+    background: linear-gradient(120deg,
+            #F4EBFF,
+            #FFFFFF);
+    border: 1px solid #E8D9FF;
+    border-radius: var(--radius-lg);
+    padding: 23px 26px;
+    margin-bottom: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand-billing-outstanding-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand-billing-outstanding-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FCE7C3;
+    color: #C47A0A;
+    border-radius: 13px;
+    font-size: 21px;
+}
+
+.brand-billing-outstanding-left h3 {
+    color: var(--color-text-primary);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.brand-billing-outstanding-left p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.brand-billing-outstanding-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand-billing-outstanding-right h3 {
+    color: var(--color-primary);
+    font-size: 23px;
+    white-space: nowrap;
+}
+
+.brand-billing-outstanding-right .btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.brand-billing-outstanding-right .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   COMMON CARD HEADING
+========================================= */
+
+.brand-billing-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.brand-billing-card-heading h3 {
+    color: var(--color-text-primary);
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.brand-billing-card-heading p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.brand-billing-card-heading>span {
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+    border-radius: var(--radius-full);
+    padding: 7px 13px;
+    font-size: 12px;
+    font-weight: var(--font-semibold);
+    white-space: nowrap;
+}
+
+/* =========================================
+   TRANSACTION HISTORY CARD
+========================================= */
+
+.brand-billing-transactions-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-lg);
+    padding: 25px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 28px;
+}
+
+.brand-billing-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.brand-billing-search {
+    width: 360px;
+    max-width: 100%;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 0 13px;
+    background: var(--color-white);
+}
+
+.brand-billing-search>i {
+    color: var(--color-text-muted);
+    font-size: 14px;
+}
+
+.brand-billing-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-text-primary);
+    font-family: var(--font-primary);
+    font-size: 13px;
+}
+
+.brand-billing-search button {
+    border: none;
+    background: transparent;
+    color: var(--color-text-muted);
+    cursor: pointer;
+}
+
+.brand-billing-filters {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.brand-billing-filters button {
+    border: 1px solid var(--color-border);
+    background: var(--color-white);
+    color: var(--color-text-secondary);
+    border-radius: var(--radius-full);
+    padding: 9px 15px;
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.brand-billing-filters button:hover,
+.brand-billing-filters button.active {
+    background: var(--color-primary-soft);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+/* =========================================
+   TRANSACTION TABLE
+========================================= */
+
+.brand-billing-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.brand-billing-table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.brand-billing-table thead {
+    background: #F8F6FB;
+}
+
+.brand-billing-table th {
+    padding: 15px 13px;
+    color: var(--color-text-secondary);
+    font-size: 11px;
+    font-weight: var(--font-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand-billing-table td {
+    padding: 16px 13px;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    border-bottom: 1px solid var(--color-border-light);
+    white-space: nowrap;
+}
+
+.brand-billing-table tbody tr:hover {
+    background: #FCFAFF;
+}
+
+.brand-billing-transaction-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.brand-billing-transaction-icon {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-radius: 10px;
+}
+
+.brand-billing-transaction-info strong {
+    display: block;
+    color: var(--color-text-primary);
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.brand-billing-transaction-info span {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+.brand-billing-invoice-id {
+    color: var(--color-primary);
+    font-weight: var(--font-semibold);
+    font-size: 11px;
+}
+
+.brand-billing-method {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.brand-billing-method i {
+    color: var(--color-text-muted);
+}
+
+.brand-billing-amount {
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+.brand-billing-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    font-weight: var(--font-semibold);
+}
+
+.brand-billing-status.paid {
+    color: #15803D;
+    background: #DCFCE7;
+}
+
+.brand-billing-status.pending {
+    color: #B45309;
+    background: #FEF3C7;
+}
+
+.brand-billing-status.failed {
+    color: #DC2626;
+    background: #FEE2E2;
+}
+
+.brand-billing-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.brand-billing-actions button {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-white);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.brand-billing-actions button:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    background: var(--color-primary-soft);
+}
+
+.brand-billing-table-footer {
+    padding-top: 17px;
+    margin-top: 5px;
+    border-top: 1px solid var(--color-border-light);
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+.brand-billing-empty {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.brand-billing-empty>i {
+    font-size: 32px;
+    color: var(--color-primary);
+    margin-bottom: 13px;
+}
+
+.brand-billing-empty h4 {
+    color: var(--color-text-primary);
+    margin-bottom: 6px;
+}
+
+.brand-billing-empty p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+/* =========================================
+   PAYMENT METHODS
+========================================= */
+
+.brand-billing-payment-card,
+.brand-billing-info-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-lg);
+    padding: 25px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 28px;
+}
+
+.brand-billing-add-method {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.brand-billing-add-method:hover {
+    color: white;
+    background: var(--color-primary);
+}
+
+.brand-billing-payment-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-billing-payment-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.brand-billing-payment-item:last-child {
+    border-bottom: none;
+}
+
+.brand-billing-payment-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+    background: var(--color-primary-soft);
+    border-radius: 11px;
+    font-size: 19px;
+}
+
+.brand-billing-payment-info {
+    flex: 1;
+}
+
+.brand-billing-payment-info strong {
+    display: block;
+    color: var(--color-text-primary);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.brand-billing-payment-info span {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+.brand-billing-primary {
+    color: #15803D;
+    background: #DCFCE7;
+    border-radius: var(--radius-full);
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: var(--font-semibold);
+}
+
+.brand-billing-make-primary {
+    border: none;
+    background: transparent;
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 11px;
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+}
+
+.brand-billing-remove {
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: white;
+    color: var(--color-danger);
+    cursor: pointer;
+}
+
+.brand-billing-remove:hover {
+    background: var(--color-danger-soft);
+}
+
+/* =========================================
+   BILLING INFORMATION
+========================================= */
+
+.brand-billing-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.brand-billing-info-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.brand-billing-info-grid span {
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+.brand-billing-info-grid strong {
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+/* =========================================
+   MODAL
+========================================= */
+
+.brand-billing-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(11, 5, 33, 0.55);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.brand-billing-modal,
+.brand-billing-invoice-modal {
+    width: 100%;
+    max-width: 560px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 27px;
+    box-shadow: var(--shadow-lg);
+    animation: brandBillingModalIn 0.25s ease;
+}
+
+@keyframes brandBillingModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.brand-billing-modal-header,
+.brand-billing-invoice-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.brand-billing-modal-header span {
+    color: var(--color-primary);
+    font-size: 10px;
+    font-weight: var(--font-bold);
+    letter-spacing: 1px;
+}
+
+.brand-billing-modal-header h3 {
+    color: var(--color-text-primary);
+    font-size: 19px;
+    margin-top: 7px;
+}
+
+.brand-billing-modal-header button,
+.brand-billing-invoice-heading button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 8px;
+    background: var(--color-surface-secondary);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+}
+
+.brand-billing-modal-amount {
+    padding: 20px;
+    margin-bottom: 22px;
+    text-align: center;
+    background: var(--color-primary-soft);
+    border-radius: var(--radius-md);
+}
+
+.brand-billing-modal-amount>span:first-child {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+}
+
+.brand-billing-modal-amount h2 {
+    color: var(--color-primary);
+    font-size: 28px;
+    margin: 9px 0 12px;
+}
+
+.brand-billing-modal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.brand-billing-modal-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.brand-billing-modal-grid span {
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+.brand-billing-modal-grid strong {
+    color: var(--color-text-primary);
+    font-size: 12px;
+}
+
+.brand-billing-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* =========================================
+   INVOICE MODAL
+========================================= */
+
+.brand-billing-invoice-modal {
+    max-width: 650px;
+}
+
+.brand-billing-invoice-heading {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.brand-billing-invoice-heading span {
+    color: var(--color-primary);
+    font-size: 21px;
+    font-weight: var(--font-extrabold);
+}
+
+.brand-billing-invoice-heading h2 {
+    color: var(--color-text-primary);
+    font-size: 19px;
+    margin-top: 6px;
+}
+
+.brand-billing-invoice-number {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.brand-billing-invoice-number div,
+.brand-billing-invoice-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.brand-billing-invoice-number span,
+.brand-billing-invoice-details span {
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+.brand-billing-invoice-number strong,
+.brand-billing-invoice-details strong {
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+.brand-billing-invoice-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px 0;
+    border-top: 1px solid var(--color-border-light);
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.brand-billing-invoice-details p {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+}
+
+.brand-billing-invoice-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 0;
+}
+
+.brand-billing-invoice-total span {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.brand-billing-invoice-total h2 {
+    color: var(--color-primary);
+    font-size: 25px;
+}
+
+.brand-billing-invoice-status {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    background: var(--color-surface-secondary);
+    border-radius: var(--radius-md);
+    font-size: 12px;
+}
+
+.brand-billing-invoice-status strong {
+    color: var(--color-success);
+}
+
+.brand-billing-invoice-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* =========================================
+   ADD PAYMENT METHOD FORM
+========================================= */
+
+.brand-billing-add-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.brand-billing-add-form label {
+    color: var(--color-text-primary);
+    font-size: 12px;
+    font-weight: var(--font-semibold);
+    margin-top: 5px;
+}
+
+.brand-billing-add-form input,
+.brand-billing-add-form select {
+    width: 100%;
+    height: 45px;
+    padding: 0 13px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    outline: none;
+    background: white;
+    color: var(--color-text-primary);
+    font-family: var(--font-primary);
+    font-size: 13px;
+}
+
+.brand-billing-add-form input:focus,
+.brand-billing-add-form select:focus {
+    border-color: var(--color-primary);
+}
+
+.brand-billing-security-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: var(--color-text-muted);
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.brand-billing-security-note i {
+    color: var(--color-success);
+    margin-top: 2px;
+}
+
+.brand-billing-add-form button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .brand-billing-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .brand-billing-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-billing-search {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .brand-billing-section {
+        padding: 22px 18px 40px;
+    }
+
+    .brand-billing-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-billing-heading .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .brand-billing-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .brand-billing-stat-card {
+        padding: 16px;
+    }
+
+    .brand-billing-stat-card h3 {
+        font-size: 20px;
+    }
+
+    .brand-billing-outstanding {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .brand-billing-outstanding-right {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .brand-billing-transactions-card,
+    .brand-billing-payment-card,
+    .brand-billing-info-card {
+        padding: 18px;
+    }
+
+    .brand-billing-card-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-billing-filters {
+        width: 100%;
+    }
+
+    .brand-billing-payment-item {
+        flex-wrap: wrap;
+    }
+
+    .brand-billing-payment-info {
+        min-width: 150px;
+    }
+
+    .brand-billing-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .brand-billing-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-billing-stat-card {
+        padding: 19px;
+    }
+
+    .brand-billing-outstanding-right {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-billing-outstanding-right .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .brand-billing-modal,
+    .brand-billing-invoice-modal {
+        padding: 19px;
+    }
+
+    .brand-billing-modal-grid,
+    .brand-billing-invoice-details {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-billing-modal-footer,
+    .brand-billing-invoice-actions {
+        flex-direction: column;
+    }
+
+    .brand-billing-modal-footer button,
+    .brand-billing-invoice-actions button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .brand-billing-invoice-number {
+        flex-direction: column;
+    }
+
+    .brand-billing-payment-item {
+        gap: 10px;
+    }
+}
+
+/* =========================================
+   PRINT
+========================================= */
+
+@media print {
+
+    .dashboard-layout>*:not(.dashboard-main),
+    .dashboard-main>header,
+    .brand-billing-heading,
+    .brand-billing-stats,
+    .brand-billing-outstanding,
+    .brand-billing-toolbar,
+    .brand-billing-payment-card,
+    .brand-billing-info-card,
+    .brand-billing-actions,
+    .brand-billing-modal-overlay {
+        display: none !important;
+    }
+
+    .brand-billing-section {
+        padding: 0;
+        background: white;
+    }
+
+    .brand-billing-transactions-card {
+        border: none;
+        box-shadow: none;
+    }
+
+    .brand-billing-table {
+        min-width: 100%;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .brand-collaborations-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .brand-collaborations-section {
+        padding: 25px 15px 40px;
+    }
+
+    .brand-collaborations-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-collaborations-stats {
+        gap: 12px;
+    }
+
+    .brand-collaboration-stat-card {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .brand-collaboration-stat-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .brand-collaboration-stat-card h3 {
+        font-size: 20px;
+    }
+
+    .brand-collaboration-stat-card span {
+        font-size: 11px;
+    }
+
+    .brand-collaborations-table-header {
+        padding: 18px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-collaborations-toolbar {
+        padding: 16px;
+        align-items: stretch;
+    }
+
+    .brand-collaborations-search {
+        width: 100%;
+    }
+
+    .brand-collaborations-filters {
+        width: 100%;
+    }
+
+    .brand-collaborations-filters button {
+        flex: 1;
+        padding: 9px 8px;
+    }
+
+    .brand-collaborations-table-footer {
+        padding: 15px;
+    }
+
+    .brand-collaboration-modal {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .brand-collaborations-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-collaboration-modal-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .brand-collaboration-modal-footer {
+        flex-direction: column-reverse;
+    }
+
+    .brand-collaboration-modal-footer .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+    .brand-requests-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .brand-requests-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-requests-search {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-requests-page {
+        padding: 22px 16px;
+    }
+
+    .brand-requests-section {
+        padding: 18px;
+    }
+
+    .brand-requests-section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .brand-requests-filters {
+        width: 100%;
+    }
+
+    .brand-request-filter {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .brand-request-modal {
+        padding: 20px;
+    }
+
+    .brand-request-modal-creator {
+        flex-wrap: wrap;
+    }
+
+    .brand-request-modal-creator>.brand-request-status {
+        margin-left: 68px;
+    }
+}
+
+@media (max-width: 520px) {
+    .brand-requests-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .brand-request-stat {
+        padding: 17px;
+    }
+
+    .brand-request-modal-overlay {
+        padding: 10px;
+    }
+
+    .brand-request-modal {
+        max-height: 94vh;
+        padding: 17px;
+    }
+
+    .brand-request-modal-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-request-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .brand-request-modal-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .brand-request-modal-footer>.btn {
+        width: 100%;
+    }
+
+    .brand-request-decision-actions {
+        width: 100%;
+    }
+
+    .brand-request-decision-actions button {
+        flex: 1;
+        padding: 11px 9px;
+    }
+}
+
 
 /* ==============================
    RESPONSIVE

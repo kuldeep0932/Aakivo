@@ -78,17 +78,17 @@ function Sidebar({ role, isOpen }) {
         },
         {
             title: "Requests",
-            path: "/brand/requests",
+            path: "/dashboard/brand/requests",
             icon: "fas fa-envelope",
         },
         {
             title: "Collaborations",
-            path: "/brand/collaborations",
+            path: "/dashboard/brand/collaborations",
             icon: "fas fa-handshake",
         },
         {
             title: "Payments",
-            path: "/brand/payments",
+            path: "/dashboard/brand/payments",
             icon: "fas fa-wallet",
         },
     ];
